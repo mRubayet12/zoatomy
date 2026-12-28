@@ -1,0 +1,139 @@
+# Import summary: homo-sapiens / ligaments
+
+Source: Z-Anatomy commit `4a317a3`, collection "3: Joints".
+
+- Meshes imported: 300 (161,107 triangles before optimization)
+- Groups: 21 from the source hierarchy, plus 143 left/right pair groups
+- Structures with a TA2 Latin name: 448 of 464
+- part_of relations (mesh parented to mesh in the source): 2
+- Not watertight: 26 meshes
+
+## Excluded
+
+- Acetabular labrum.l: Imported with the skeleton (cartilage parts).
+- Acetabular labrum.r: Imported with the skeleton (cartilage parts).
+- Articular capsule of acromioclavicular joint.l: Imported with the joint capsules.
+- Articular capsule of acromioclavicular joint.r: Imported with the joint capsules.
+- Articular capsule of elbow joint.l: Imported with the joint capsules.
+- Articular capsule of elbow joint.r: Imported with the joint capsules.
+- Articular capsule of glenohumeral joint.l: Imported with the joint capsules.
+- Articular capsule of glenohumeral joint.r: Imported with the joint capsules.
+- Articular capsule of hip joint.l: Imported with the joint capsules.
+- Articular capsule of hip joint.r: Imported with the joint capsules.
+- Articular capsule of interphalangeal joint of great toe.l: Imported with the joint capsules.
+- Articular capsule of interphalangeal joint of great toe.r: Imported with the joint capsules.
+- Articular capsule of knee joint.l: Imported with the joint capsules.
+- Articular capsule of knee joint.r: Imported with the joint capsules.
+- Articular capsule of radiocarpal joint.l: Imported with the joint capsules.
+- Articular capsule of radiocarpal joint.r: Imported with the joint capsules.
+- Articular capsule of sternoclavicular joint.l: Imported with the joint capsules.
+- Articular capsule of sternoclavicular joint.r: Imported with the joint capsules.
+- Articular capsule of superior tibiofibular joint.l: Imported with the joint capsules.
+- Articular capsule of superior tibiofibular joint.r: Imported with the joint capsules.
+- Articular capsule of temporomandibular joint.l: Imported with the joint capsules.
+- Articular capsule of temporomandibular joint.r: Imported with the joint capsules.
+- Articular capsules of distal interphalangeal joints of foot.l: Imported with the joint capsules.
+- Articular capsules of distal interphalangeal joints of foot.r: Imported with the joint capsules.
+- Articular capsules of distal interphalangeal joints.l: Imported with the joint capsules.
+- Articular capsules of distal interphalangeal joints.r: Imported with the joint capsules.
+- Articular capsules of metacarpophalangeal joints.l: Imported with the joint capsules.
+- Articular capsules of metacarpophalangeal joints.r: Imported with the joint capsules.
+- Articular capsules of metatarsophalangeal joints.l: Imported with the joint capsules.
+- Articular capsules of metatarsophalangeal joints.r: Imported with the joint capsules.
+- Articular capsules of proximal interphalangeal joints of foot.l: Imported with the joint capsules.
+- Articular capsules of proximal interphalangeal joints of foot.r: Imported with the joint capsules.
+- Articular capsules of proximal interphalangeal joints.l: Imported with the joint capsules.
+- Articular capsules of proximal interphalangeal joints.r: Imported with the joint capsules.
+- Articular disc of acromioclavicular joint.l: Imported with the skeleton (cartilage parts).
+- Articular disc of acromioclavicular joint.r: Imported with the skeleton (cartilage parts).
+- Articular disc of distal radio-ulnar joint.l: Imported with the skeleton (cartilage parts).
+- Articular disc of distal radio-ulnar joint.r: Imported with the skeleton (cartilage parts).
+- Articular disc of sternoclavicular joint.l: Imported with the skeleton (cartilage parts).
+- Articular disc of sternoclavicular joint.r: Imported with the skeleton (cartilage parts).
+- Articular disc of temporomandibular joint.l: Imported with the skeleton (cartilage parts).
+- Articular disc of temporomandibular joint.r: Imported with the skeleton (cartilage parts).
+- External intercostal membrane.l: Owner review 8: membranes (intercostal, interosseous, obturator, thyrohyoid, quadrangular) are not in the list of joint parts to import.
+- External intercostal membrane.r: Owner review 8: membranes (intercostal, interosseous, obturator, thyrohyoid, quadrangular) are not in the list of joint parts to import.
+- Glenoid labrum.l: Imported with the skeleton (cartilage parts).
+- Glenoid labrum.r: Imported with the skeleton (cartilage parts).
+- Infrapatellar fat pad.l: Owner review 8: not in the list of joint parts to import (a fat pad).
+- Infrapatellar fat pad.r: Owner review 8: not in the list of joint parts to import (a fat pad).
+- Internal intercostal membrane.l: Owner review 8: membranes (intercostal, interosseous, obturator, thyrohyoid, quadrangular) are not in the list of joint parts to import.
+- Internal intercostal membrane.r: Owner review 8: membranes (intercostal, interosseous, obturator, thyrohyoid, quadrangular) are not in the list of joint parts to import.
+- Interosseous membrane of forearm.l: Owner review 8: membranes (intercostal, interosseous, obturator, thyrohyoid, quadrangular) are not in the list of joint parts to import.
+- Interosseous membrane of forearm.r: Owner review 8: membranes (intercostal, interosseous, obturator, thyrohyoid, quadrangular) are not in the list of joint parts to import.
+- Interosseous membrane of leg.l: Owner review 8: membranes (intercostal, interosseous, obturator, thyrohyoid, quadrangular) are not in the list of joint parts to import.
+- Interosseous membrane of leg.r: Owner review 8: membranes (intercostal, interosseous, obturator, thyrohyoid, quadrangular) are not in the list of joint parts to import.
+- Interpubic disc: Imported with the skeleton (cartilage parts).
+- Intervertebral disc C2-C3: Imported with the skeleton (cartilage parts).
+- Intervertebral disc C3-C4: Imported with the skeleton (cartilage parts).
+- Intervertebral disc C4-C5: Imported with the skeleton (cartilage parts).
+- Intervertebral disc C5-C6: Imported with the skeleton (cartilage parts).
+- Intervertebral disc C6-C7: Imported with the skeleton (cartilage parts).
+- Intervertebral disc C7-T1: Imported with the skeleton (cartilage parts).
+- Intervertebral disc L1-L2: Imported with the skeleton (cartilage parts).
+- Intervertebral disc L2-L3: Imported with the skeleton (cartilage parts).
+- Intervertebral disc L3-L4: Imported with the skeleton (cartilage parts).
+- Intervertebral disc L4-L5: Imported with the skeleton (cartilage parts).
+- Intervertebral disc L5-S1: Imported with the skeleton (cartilage parts).
+- Intervertebral disc T1-T2: Imported with the skeleton (cartilage parts).
+- Intervertebral disc T10-T11: Imported with the skeleton (cartilage parts).
+- Intervertebral disc T11-T12: Imported with the skeleton (cartilage parts).
+- Intervertebral disc T12-L1: Imported with the skeleton (cartilage parts).
+- Intervertebral disc T2-T3: Imported with the skeleton (cartilage parts).
+- Intervertebral disc T3-T4: Imported with the skeleton (cartilage parts).
+- Intervertebral disc T4-T5: Imported with the skeleton (cartilage parts).
+- Intervertebral disc T5-T6: Imported with the skeleton (cartilage parts).
+- Intervertebral disc T6-T7: Imported with the skeleton (cartilage parts).
+- Intervertebral disc T7-T8: Imported with the skeleton (cartilage parts).
+- Intervertebral disc T8-T9: Imported with the skeleton (cartilage parts).
+- Intervertebral disc T9-T10: Imported with the skeleton (cartilage parts).
+- Lateral meniscus.l: Imported with the skeleton (cartilage parts).
+- Lateral meniscus.r: Imported with the skeleton (cartilage parts).
+- Medial meniscus.l: Imported with the skeleton (cartilage parts).
+- Medial meniscus.r: Imported with the skeleton (cartilage parts).
+- Nucleus pulposus C2-C3: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus C3-C4: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus C4-C5: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus C5-C6: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus C6-C7: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus C7-T1: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus L1-L2: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus L2-L3: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus L3-L4: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus L4-L5: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus L5-S1: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus T1-T2: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus T10-T11: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus T11-T12: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus T12-L1: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus T2-T3: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus T3-T4: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus T4-T5: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus T5-T6: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus T6-T7: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus T7-T8: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus T8-T9: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus T9-T10: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Obturator membrane.l: Owner review 8: membranes (intercostal, interosseous, obturator, thyrohyoid, quadrangular) are not in the list of joint parts to import.
+- Obturator membrane.r: Owner review 8: membranes (intercostal, interosseous, obturator, thyrohyoid, quadrangular) are not in the list of joint parts to import.
+- Pubic symphysis: Imported with the skeleton (cartilage parts).
+- Quadrangular membrane.l: Owner review 8: membranes (intercostal, interosseous, obturator, thyrohyoid, quadrangular) are not in the list of joint parts to import.
+- Quadrangular membrane.r: Owner review 8: membranes (intercostal, interosseous, obturator, thyrohyoid, quadrangular) are not in the list of joint parts to import.
+- Sacrococcygeal symphysis: Imported with the skeleton (cartilage parts).
+- Triradiate cartilage.l: A growth cartilage of the hip bone, absent in an adult body.
+- Triradiate cartilage.r: A growth cartilage of the hip bone, absent in an adult body.
+
+## Skipped by the exporter (no surface to export)
+
+- Labels: 113 texts, 66 anchors
+- nothing else
+
+## Names without a TA2 match (no Latin name shown)
+
+- Anterior meniscotibial ligament (Lateral meniscus)
+- Anterior meniscotibial ligament (Medial meniscus)
+- Frenula capsulae
+- Ligaments
+- Posterior meniscotibial ligament (Lateral meniscus)
+- Posterior meniscotibial ligament (Medial meniscus)

@@ -1,0 +1,27 @@
+# Stable structure IDs for the HuBMAP prostate set (CLAUDE.md §7.4): source node → ID. Never reuse an ID.
+group:VH_M_male_genital_duct: hs.group.male-genital-ducts
+group:VH_M_prostate_gland: hs.group.prostate
+group:VH_M_prostate_duct: hs.group.prostate-duct
+group:VH_M_peripheral_zone_of_prostate: hs.group.peripheral-zone-of-prostate
+group:VH_M_transition_zone_of_prostate: hs.group.transition-zone-of-prostate
+group:VH_M_central_zone_of_prostate: hs.group.central-zone-of-prostate
+group:VH_M_anterior_fibromuscular_stroma: hs.group.anterior-fibromuscular-stroma
+part:VH_M_seminal_vesicle_R: hs.genital.seminal-gland.r
+part:VH_M_ejaculatory_duct_L: hs.genital.ejaculatory-duct.l
+part:VH_M_ejaculatory_duct_R: hs.genital.ejaculatory-duct.r
+part:VH_M_prostatic_utricle: hs.genital.prostatic-utricle
+part:VH_M_seminal_colliculus: hs.genital.seminal-colliculus
+part:VH_M_prostate_duct_R: hs.genital.prostate-duct.r
+part:VH_M_prostate_duct_L: hs.genital.prostate-duct.l
+part:VH_M_apex_of_prostate: hs.genital.apex-of-prostate
+part:VH_M_base_of_prostate: hs.genital.base-of-prostate
+part:VH_M_peripheral_zone_of_prostate_R: hs.genital.peripheral-zone-of-prostate.r
+part:VH_M_peripheral_zone_of_prostate_L: hs.genital.peripheral-zone-of-prostate.l
+part:VH_M_transition_zone__of_prostate_L: hs.genital.transition-zone-of-prostate.l
+part:VH_M_transition_zone_of_prostate_R: hs.genital.transition-zone-of-prostate.r
+part:VH_M_central_zone_of_prostate_R: hs.genital.central-zone-of-prostate.r
+part:VH_M_central_zone_of_prostate_L: hs.genital.central-zone-of-prostate.l
+part:VH_M_anterior_fibromuscular_stroma_L: hs.genital.anterior-fibromuscular-stroma.l
+part:VH_M_anterior_fibromuscular_stroma_R: hs.genital.anterior-fibromuscular-stroma.r
+part:VH_M_seminal_vesicle_L: hs.genital.seminal-gland.l
+part:VH_M_vas_deferens_L: hs.genital.ductus-deferens-end-part.l

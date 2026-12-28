@@ -1,0 +1,863 @@
+# Z-Anatomy source configuration (D-10). PINNED: never update past this version (CLAUDE.md §13, D-10).
+# Z-Anatomy material shared from 2027 is CC BY-NC-SA 4.0; this pre-2027 version is CC BY-SA 4.0.
+registryId: z-anatomy-2023
+repository: https://github.com/Z-Anatomy/Models-of-human-anatomy
+commit: 4a317a3b751835be3f4dcbc5550d3b7cd2cb8e97
+archive:
+  path: assets-downloads/z-anatomy/Z-Anatomy.zip
+  sha256: e029688545627bd0214b269e1063143abb580aad72b2c2445d6d8a9a0d9da736
+  member: Z-Anatomy/Startup.blend
+termList:
+  path: assets-downloads/z-anatomy/TA2.csv
+  sha256: 0f9092a328b27dcd15d696d9f9a4087deb229a1aad21b75876657622de835974
+unpackTo: .cache/sources/z-anatomy
+
+# Z-Anatomy's frame already matches ADR 0002 after the standard Blender → glTF axis conversion:
+# sole surfaces at z ≈ −0.0004 m, body centered on x = 0, ".l" objects at +X (subject's left),
+# anterior −Y (→ +Z in glTF). No extra transform.
+transform: { translate: [0, 0, 0], scale: 1 }
+
+# Parts left out: non-commercial, or no clear license (owner rule, 2026-12-17).
+exclude:
+  - pattern: "^(Malleus|Incus|Stapes)\\.(l|r)$"
+    reason: "Auditory ossicles: provenance unclear (Z-Anatomy credits a CC BY-NC-SA ear model from the University of Dundee). Re-include only after confirming they are not from it."
+  - pattern: "^[?]"
+    reason: "Unnamed object in the source (a placeholder name starting with question marks, e.g. '????????', '?x'); can't be named without inventing anatomy."
+  - pattern: "^(Kidney|Renal pelvis)\\.(l|r)$"
+    reason: "Kidney model is CC BY-NC 4.0 (Lissie Cowley). Replace with HuBMAP kidney."
+
+systems:
+  skeletal:
+    collection: "1: Skeletal system"
+    # Structures the source does not have (owner review 10).
+    notes:
+      - name: Patella.l
+        text: "The patellar ligament, which joins the patella to the tibia, is not in the source model (Z-Anatomy): it has only the areas where the ligament attaches on the patella and the tibia. It is not shown."
+        sources: [z-anatomy]
+      - name: Patella.r
+        text: "The patellar ligament, which joins the patella to the tibia, is not in the source model (Z-Anatomy): it has only the areas where the ligament attaches on the patella and the tibia. It is not shown."
+        sources: [z-anatomy]
+    rootGroup: "Skeletal system.g"
+    zoatomySystem: skeletal
+    # Top-level groups (direct children of the root group, or deeper) that go to the appendicular chunk.
+    depthLayer: skeleton
+    # angularAbove: one more level where the median dihedral angle is still above it (ADR 0016, 0017).
+    # Phones and tablets get the lite variant instead, so this is limited by the desktop triangle
+    # budget (≥ 0.5 M free at the heaviest view), not the 6.5 MB phone download.
+    # alsoSmooth: large bones with few triangles whose silhouettes look faceted although their median
+    # angle is low (ADR 0018).
+    subdivide:
+      below: 1600
+      twiceBelow: 300
+      angularAbove: 10
+      angularMaxTris: 20000
+      alsoSmooth: ["^Hip bone\\.(l|r)$", "^Femur\\.(l|r)$", "^Humerus\\.(l|r)$"]
+    # Lighter bones for zoomed-out views on desktop (ADR 0015, 0018): simplified as far as the
+    # 0.8 mm error cap allows, since a LOD only shows while its error is under 0.4 device px.
+    lod: { ratio: 0.1, maxError: 0.0008, minTriangles: 6000 }
+    # Simplified copy for phones and tablets (ADR 0017).
+    lite: { ratio: 0.3, maxError: 0.0005 }
+    # Short tree labels: drop words the parent group already says (full name kept elsewhere).
+    shortLabels:
+      - { pattern: "^Bones of free part of (upper|lower) limb$", replace: "Free part" }
+    # Toes, not "fingers of foot" (owner review, 2026-12-24): TA2 names the digits of the foot
+    # Great toe, Second toe, Third toe, Fourth toe and Little toe. The Latin names and
+    # The old names are kept as search synonyms. Z-Anatomy's digit-by-digit rows ("1510*1") are
+    # its own expansions, not TA2 entries, so each bone gets TA2's term for its phalanx type, which
+    # TA2 uses for every toe: Phalanx proximalis, media and distalis pedis.
+    displayNames:
+      - {
+          pattern: "^Proximal phalanx of (.*) finger of foot",
+          replace: "Proximal phalanx of $1 finger of foot",
+          source: ta2-z-anatomy,
+          latin: "Phalanx proximalis pedis",
+        }
+      - {
+          pattern: "^Middle phalanx of (.*) finger of foot",
+          replace: "Middle phalanx of $1 finger of foot",
+          source: ta2-z-anatomy,
+          latin: "Phalanx media pedis",
+        }
+      - {
+          pattern: "^Distal phalanx of (.*) finger of foot",
+          replace: "Distal phalanx of $1 finger of foot",
+          source: ta2-z-anatomy,
+          latin: "Phalanx distalis pedis",
+        }
+      # Vertebrae (owner review 7): C7 has its own TA2 term, Vertebra prominens. Where TA2
+      # has only a generic term (C3–C5: Vertebra cervicalis; T2–T6: Vertebra thoracica; T7–T12:
+      # Vertebra thoracica inferior; L1–L5: Vertebra lumbalis), the Latin gets the level in
+      # brackets. Atlas, axis, C6 and T1 have specific terms already.
+      - {
+          pattern: "^Vertebra C7$",
+          replace: "Vertebra C7",
+          source: ta2-z-anatomy,
+          latin: "Vertebra prominens",
+          replaceLatin: true,
+        }
+      - {
+          pattern: "^Vertebra (C[345]|T[2-9]|T1[0-2]|L[1-5])$",
+          replace: "Vertebra $1",
+          source: ta2-z-anatomy,
+          latinQualifier: "$1",
+        }
+      - { pattern: " of first finger of foot", replace: " of great toe", source: ta2-z-anatomy }
+      - { pattern: " of second finger of foot", replace: " of second toe", source: ta2-z-anatomy }
+      - { pattern: " of third finger of foot", replace: " of third toe", source: ta2-z-anatomy }
+      - { pattern: " of fourth finger of foot", replace: " of fourth toe", source: ta2-z-anatomy }
+      - { pattern: " of fifth finger of foot", replace: " of little toe", source: ta2-z-anatomy }
+    chunks:
+      skeletal.appendicular: ["Bones of upper limb.g", "Bones of lower limb.g"]
+      skeletal.axial: ["*"]
+
+  # Intervertebral discs (owner review 7, 2026-12-25). Z-Anatomy keeps joints in their own
+  # collection ("3: Joints"), which was never imported; the discs are not credited to any outside
+  # model in its README, so they are CC BY-SA 4.0 like the rest. Only the discs for now: the other
+  # joint parts found there (menisci, pubic symphysis, labra, ligaments…) wait for the owner.
+  # Z-Anatomy's joints collection (CC BY-SA 4.0: its README credits no outside model for any joint
+  # group; ADR 0037, 0039). Three imports from it (owner review 8): the cartilage parts with the
+  # skeleton (discs, menisci, labra, articular discs, pubic symphysis), the ligaments and the joint
+  # capsules as their own systems, hidden until turned on and loaded only then.
+  joints:
+    collection: "3: Joints"
+    onlyUnderRoot: true
+    rootGroup: "Joints.g"
+    rootParent: hs.sys.skeletal
+    keepGroups:
+      [
+        "Joints of skull.g",
+        "Temporomandibular joint.g",
+        "Laryngeal joints.g",
+        "Joints of vertebral column.g",
+        "Intervertebral symphysis.g",
+        "Thoracic joints.g",
+        "Joints of upper limb.g",
+        "Acromioclavicular joint.g",
+        "Sternoclavicular joint.g",
+        "Glenohumeral joint.g",
+        "Elbow joint.g",
+        "Distal radio-ulnar joint.g",
+        "Radiocarpal joint.g",
+        "Joints of hand.g",
+        "Joints of lower limb.g",
+        "Sacro-iliac joint.g",
+        "Hip joint.g",
+        "Knee joint.g",
+        "Superior tibiofibular joint.g",
+        "Ankle joint.g",
+        "Joints of foot.g",
+      ]
+    zoatomySystem: skeletal
+    depthLayer: skeleton
+    categoryRules:
+      - { category: joint, preset: cartilage }
+    # Owner review 9: the discs' source surfaces are crumpled (10 % of their edges fold by more
+    # than 31–39°, the femur's 22°), so they shaded faceted. Normals only; the surface is unchanged.
+    smoothNormals:
+      - { pattern: "^Intervertebral disc ", passes: 12 }
+    exclude:
+      # Owner review 8: not in the owner's list (menisci, pubic symphysis, labra, articular discs,
+      # ligaments, capsules); listed for the owner (ADR 0039). The sacrococcygeal symphysis was
+      # added in owner review 9.
+      - pattern: "^Nucleus pulposus "
+        reason: "Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in."
+      - pattern: "^Triradiate cartilage\\."
+        reason: "A growth cartilage of the hip bone, absent in an adult body."
+      - pattern: "^Infrapatellar fat pad\\."
+        reason: "Owner review 8: not in the list of joint parts to import (a fat pad)."
+      - pattern: "membrane"
+        reason: "Owner review 8: membranes (intercostal, interosseous, obturator, thyrohyoid, quadrangular) are not in the list of joint parts to import."
+      - pattern: "^(?!Intervertebral disc |Medial meniscus|Lateral meniscus|Pubic symphysis$|Interpubic disc$|Sacrococcygeal symphysis$|Glenoid labrum|Acetabular labrum|Articular disc of )"
+        reason: "Imported as a ligament or capsule (their own systems), or left out above."
+    # TA2 has one term for every disc (Discus intervertebralis); the Latin name gets the
+    # source's level in brackets so it still says which disc.
+    displayNames:
+      - {
+          pattern: "^Intervertebral disc ([CTLS]\\d+)-([CTLS]\\d+)$",
+          replace: "Intervertebral disc $1–$2",
+          source: ta2-z-anatomy,
+          latin: "Discus intervertebralis",
+          latinQualifier: "$1–$2",
+        }
+    lod: { ratio: 0.3, maxError: 0.0008, minTriangles: 2000 }
+    lite: { ratio: 0.3, maxError: 0.0005 }
+    chunks:
+      skeletal.joints: ["*"]
+
+  ligaments:
+    collection: "3: Joints"
+    onlyUnderRoot: true
+    rootGroup: "Joints.g"
+    rootName: "Ligaments"
+    groupIdNamespace: ligaments
+    keepGroups:
+      [
+        "Joints of skull.g",
+        "Temporomandibular joint.g",
+        "Laryngeal joints.g",
+        "Joints of vertebral column.g",
+        "Intervertebral symphysis.g",
+        "Thoracic joints.g",
+        "Joints of upper limb.g",
+        "Acromioclavicular joint.g",
+        "Sternoclavicular joint.g",
+        "Glenohumeral joint.g",
+        "Elbow joint.g",
+        "Distal radio-ulnar joint.g",
+        "Radiocarpal joint.g",
+        "Joints of hand.g",
+        "Joints of lower limb.g",
+        "Sacro-iliac joint.g",
+        "Hip joint.g",
+        "Knee joint.g",
+        "Superior tibiofibular joint.g",
+        "Ankle joint.g",
+        "Joints of foot.g",
+      ]
+    zoatomySystem: ligaments
+    # The source's side labels of this ligament are swapped: ".l" lies on the subject's right,
+    # against the right temporal bone (check of owner review 8, ADR 0039). Names follow position.
+    rename: {
+        "Lateral temporomandibular ligament.l": "Lateral temporomandibular ligament (swap)",
+        "Lateral temporomandibular ligament.r": "Lateral temporomandibular ligament.l",
+        "Lateral temporomandibular ligament (swap)": "Lateral temporomandibular ligament.r",
+        # Owner review 13: these lack their side suffix in the source; each mirrors its named twin
+        # on the other side (side by position), so they pair with it.
+        "Intra-articular ligament of head of rib": "Intra-articular ligament of head of rib.l",
+        "Ulnopisiform ligament": "Ulnopisiform ligament.r",
+      }
+    depthLayer: skeleton
+    categoryRules:
+      - { category: ligament, preset: ligament }
+    exclude:
+      # Owner review 8: not in the owner's list (menisci, pubic symphysis, labra, articular discs,
+      # ligaments, capsules); listed for the owner (ADR 0039). The sacrococcygeal symphysis was
+      # added in owner review 9.
+      - pattern: "^Nucleus pulposus "
+        reason: "Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in."
+      - pattern: "^Triradiate cartilage\\."
+        reason: "A growth cartilage of the hip bone, absent in an adult body."
+      - pattern: "^Infrapatellar fat pad\\."
+        reason: "Owner review 8: not in the list of joint parts to import (a fat pad)."
+      - pattern: "membrane"
+        reason: "Owner review 8: membranes (intercostal, interosseous, obturator, thyrohyoid, quadrangular) are not in the list of joint parts to import."
+      - pattern: "^(Articular capsule|Articular capsules) "
+        reason: "Imported with the joint capsules."
+      - pattern: "^(Intervertebral disc |Medial meniscus|Lateral meniscus|Pubic symphysis$|Interpubic disc$|Sacrococcygeal symphysis$|Glenoid labrum|Acetabular labrum|Articular disc of )"
+        reason: "Imported with the skeleton (cartilage parts)."
+    lod: { ratio: 0.3, maxError: 0.0008, minTriangles: 2000 }
+    chunks:
+      ligaments.joints: ["*"]
+
+  joint-capsules:
+    collection: "3: Joints"
+    onlyUnderRoot: true
+    rootGroup: "Joints.g"
+    rootName: "Joint capsules"
+    groupIdNamespace: capsules
+    keepGroups:
+      [
+        "Joints of skull.g",
+        "Temporomandibular joint.g",
+        "Laryngeal joints.g",
+        "Joints of vertebral column.g",
+        "Intervertebral symphysis.g",
+        "Thoracic joints.g",
+        "Joints of upper limb.g",
+        "Acromioclavicular joint.g",
+        "Sternoclavicular joint.g",
+        "Glenohumeral joint.g",
+        "Elbow joint.g",
+        "Distal radio-ulnar joint.g",
+        "Radiocarpal joint.g",
+        "Joints of hand.g",
+        "Joints of lower limb.g",
+        "Sacro-iliac joint.g",
+        "Hip joint.g",
+        "Knee joint.g",
+        "Superior tibiofibular joint.g",
+        "Ankle joint.g",
+        "Joints of foot.g",
+      ]
+    zoatomySystem: joint-capsules
+    depthLayer: skeleton
+    categoryRules:
+      - { category: capsule, preset: joint-capsule }
+    exclude:
+      - pattern: "^(?!Articular capsules? )"
+        reason: "Imported with the skeleton or the ligaments, or left out (see the joints import)."
+    lod: { ratio: 0.3, maxError: 0.0008, minTriangles: 2000 }
+    chunks:
+      joint-capsules.joints: ["*"]
+
+  muscular:
+    collection: "4: Muscular system"
+    rootGroup: "Muscular system.g"
+    # The source keeps fasciae as a second top-level group of the same collection.
+    extraRoots: ["Fasciae.g"]
+    # Owner review 13: source objects without their side suffix, each the mirror of its named twin
+    # on the other side (side by position), so they pair with it in the tree.
+    rename: { "Iliocostalis colli muscle": "Iliocostalis colli muscle.l" }
+    zoatomySystem: muscular
+    # Category and preset follow the source's own material assignment (its author's tissue
+    # classification). "Articular capsule" is the source material of the tendon sheaths.
+    categoryRules:
+      - { material: "Bursa", category: bursa, preset: synovial }
+      - { material: "Articular capsule", category: sheath, preset: synovial }
+      - { material: "Fascia", category: fascia, preset: fascia }
+      - { material: "Ligament", category: ligament, preset: ligament }
+      - { material: "Tendon", category: tendon, preset: tendon }
+      - { material: "Cartilage", category: cartilage, preset: cartilage }
+      - { category: muscle, preset: muscle }
+    # Mesh parts with their own look: tendons of muscles.
+    partPresets: { "Tendon": tendon }
+    # Per-mesh fiber axis (principal axis) for the procedural fiber striations (ADR 0011).
+    fibers: true
+    # Lighter muscle meshes for zoomed-out views, swapped only below ~1 device pixel of error (ADR 0015).
+    lod: { ratio: 0.3, maxError: 0.0008, minTriangles: 2000 }
+    # Only where the source groups say so; no depth is inferred (CLAUDE.md §12.5).
+    depthLayers:
+      - { group: "^Superficial ", layer: superficial-muscle }
+      - { group: "^Deep ", layer: deep-muscle }
+    # The 108 most angular muscles (median dihedral angle > 17°, < 10 k triangles) get one more level
+    # (ADR 0016); 16° would put the muscular set at 24.7 MB, too close to its 25 MB budget.
+    subdivide: { below: 800, twiceBelow: 0, angularAbove: 17, angularMaxTris: 10000 }
+    shortLabels:
+      - {
+          pattern: "^(Cranial|Cervical|Thoracic|Abdominal|Pelvic|Dorsal) part of muscular system$",
+          replace: "$1 part",
+        }
+      - { pattern: "^Muscular system of (upper|lower) limb$", replace: "$1 limb" }
+      - {
+          pattern: "^(Superficial|Deep) part of (anterior|posterior) compartment of (forearm|leg)$",
+          replace: "$1 part",
+        }
+      - { pattern: "^Tendon sheaths of (upper|lower) limb$", replace: "Tendon sheaths" }
+      - { pattern: "^Tendon sheaths of (digits of hand)$", replace: "$1" }
+      - { pattern: "^Fasciae of (.+)$", replace: "$1" }
+    notes:
+      # Owner review 12: checked in the whole source file; the import didn't lose them.
+      - name: Serratus anterior muscle.l
+        text: "The source model (Z-Anatomy) has no attachment areas for this muscle on the left second and ninth ribs (the right muscle has both), so they are not listed under Attachments."
+        sources: [z-anatomy]
+    chunks:
+      muscular.upper-limb: ["Muscular system of upper limb.g", "Fasciae of upper limb.g"]
+      muscular.lower-limb: ["Muscular system of lower limb.g", "Fasciae of lower limb.g"]
+      muscular.head-neck:
+        [
+          "Cranial part of muscular system.g",
+          "Cervical part of muscular system.g",
+          "Fasciae of head.g",
+          "Cervical fasciae.g",
+        ]
+      muscular.back: ["Dorsal part of muscular system.g", "Thoracolumbar fascia.g"]
+      muscular.trunk: ["*"]
+
+  cardiovascular:
+    collection: "5: Cardiovascular system"
+    # The source has two top-level groups (arterial, venous); both hang under a system root.
+    rootGroup: "Cardiovascular system.g"
+    extraRoots: ["Arterial system.g", "Venous system.g"]
+    # Owner review 13: source objects without their side suffix, each the mirror of its named twin
+    # on the other side (side by position), so they pair with it in the tree.
+    # The two middle cerebral artery pairs are spelled differently on each side in the source
+    # ("M2" / "M2-segment", "M3 segment" / "M3-segment"); both get the source's "-segment" form.
+    rename:
+      {
+        "Descending branch of lateral circumflex femoral artery": "Descending branch of lateral circumflex femoral artery.r",
+        "Insular branches of middle cerebral artery (M2).r": "Insular branches of middle cerebral artery (M2-segment).r",
+        "Middle cerebral artery (M3 segment).l": "Middle cerebral artery (M3-segment).l",
+      }
+    zoatomySystem: cardiovascular
+    # The source files the posterior leaflet of the left atrioventricular (mitral) valve under the
+    # right atrioventricular valve; its position is the mitral valve's (between the left atrium
+    # and left ventricle). Shown under the heart (owner review 11).
+    adopt:
+      - { name: Posterior leaflet of left atrioventricular valve, parent: hs.group.heart }
+    # By source material. Conventional atlas colours: pulmonary arteries blue (deoxygenated),
+    # pulmonary veins red. Heart walls use the source's muscle material ("Trapezius").
+    categoryRules:
+      - { material: "Artery", category: artery, preset: artery }
+      - { material: "Pulmonary artery", category: artery, preset: artery-deoxygenated }
+      - { material: "Vein", category: vein, preset: vein }
+      - { material: "Pulmonary vein", category: vein, preset: vein-oxygenated }
+      - { material: "Trapezius", category: heart, preset: myocardium }
+      - { material: "Cartilage", category: heart, preset: valve }
+      - { material: "Ligament", category: heart, preset: tendon }
+      - { category: heart, preset: myocardium }
+    depthLayer: viscera
+    # Vessel tubes by size (median real radius): sides = (bevelResolution + 2) × 2.
+    curves:
+      - { minRadius: 0.004, bevelResolution: 6, resolutionU: 8 }
+      - { minRadius: 0.001, bevelResolution: 3, resolutionU: 6 }
+      - { minRadius: 0.0005, bevelResolution: 1, resolutionU: 3 }
+      # Under 0.5 mm radius: 4 sides, 2 segments per span (a pixel or two wide at normal distances; ADR 0015).
+      - { minRadius: 0, bevelResolution: 0, resolutionU: 2 }
+    subdivide: { below: 1600, twiceBelow: 0 }
+    shortLabels:
+      - { pattern: "^(Systemic|Pulmonary) (arteries|veins)$", replace: "$1 $2" }
+    # Owner review 8: measured against Z-Anatomy's own occipital bone and transverse sinuses.
+    notes:
+      - name: Posterior leaflet of left atrioventricular valve
+        text: "The source model (Z-Anatomy) has only this leaflet of the left atrioventricular (mitral) valve; its anterior leaflet is not in the source. The source files this leaflet under the right atrioventricular valve; its position is the mitral valve's, so it is shown under the heart."
+        sources: [z-anatomy]
+      - name: Heart.g
+        text: "Parts of the heart not in the source model (Z-Anatomy): the anterior leaflets of both atrioventricular valves, the anterior papillary muscle of the left ventricle, and the chordae tendineae. The left atrioventricular (mitral) valve is shown by its posterior leaflet only."
+        sources: [z-anatomy]
+      - name: Straight sinus
+        text: "In the source model (Z-Anatomy) this sinus runs through the space of the midbrain and pons and ends about 44 mm in front of the point where the model's two transverse sinuses meet. It is left out of cross-sections, where it would show as a line across the brainstem."
+        sources: [z-anatomy]
+      - name: Occipital sinus
+        text: "In the source model (Z-Anatomy) this sinus runs through the space of the medulla oblongata, from about 44 mm in front of the point where the model's two transverse sinuses meet down to the front edge of the foramen magnum. It is left out of cross-sections, where it would show as a line across the brainstem."
+        sources: [z-anatomy]
+    exclude:
+      - pattern: "^Intrarenal (arteries|veins) of (left|right) kidney$"
+        reason: "Owner review 12: left out. They run inside the kidney model (Lissie Cowley, CC BY-NC 4.0) that Z-Anatomy says it used as a reference; a note on each kidney says so."
+    chunks:
+      cardiovascular.heart: ["Heart.g", "Arteries of heart.g", "Cardiac veins.g"]
+      cardiovascular.veins: ["Venous system.g"]
+      cardiovascular.arteries: ["*"]
+
+  nervous:
+    collection: "7: Nervous system & Sense organs"
+    rootGroup: "Nervous system & Sense organs.g"
+    # Owner review 13: source objects without their side suffix, each the mirror of its named twin
+    # on the other side (side by position), so they pair with it in the tree.
+    rename:
+      {
+        "Cochlear nerve": "Cochlear nerve.r",
+        "Common plantar digital branches of medial plantar nerve": "Common plantar digital branches of medial plantar nerve.r",
+      }
+    zoatomySystem: nervous
+    # Owner rule (D-10): leave out parts without a clear licence until a licensed replacement exists.
+    # Objects that run inside Z-Anatomy's brainstem, which is left out with its brain: without it they
+    # float across the gap between the spinal cord and the HuBMAP medulla (owner review 6, 2026-12-23).
+    notes:
+      - name: Iris.l
+        text: "The ciliary body, behind the edge of the iris, is not in the source model (Z-Anatomy). Where it would be, a plain dark ring shows between the iris and the sclera."
+        sources: [z-anatomy]
+      - name: Iris.r
+        text: "The ciliary body, behind the edge of the iris, is not in the source model (Z-Anatomy). Where it would be, a plain dark ring shows between the iris and the sclera."
+        sources: [z-anatomy]
+      - name: White matter of spinal cord
+        text: "The spinal cord continues upward into the medulla oblongata at the foramen magnum. The two source models do not line up exactly here: this cord (Z-Anatomy) starts about 11 mm below the foramen magnum, where the medulla model (HuBMAP/Allen) ends, and about 10 mm further back. The gap and the offset are limits of the source models, not of the body."
+        sources: [eb1911-spinal-cord, eb1911-brain]
+    exclude:
+      - {
+          pattern: "^Central canal'$",
+          reason: "Continuation of the central canal into Z-Anatomy's (excluded) medulla; the cord's own central canal is kept.",
+        }
+      - {
+          pattern: "^Nucleus of accessory nerve\\.(l|r)$",
+          reason: "Reaches up into Z-Anatomy's (excluded) medulla and floats across the cord–brainstem gap without it.",
+        }
+      - {
+          pattern: "^Sensory root of trigeminal nerve\\.(l|r)$",
+          reason: "A vertical midline ribbon inside Z-Anatomy's (excluded) brainstem (the trigeminal tract); floats without it.",
+        }
+    excludeGroups:
+      - {
+          group: "Brain.g",
+          reason: "Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).",
+        }
+      - {
+          group: "Ear.g",
+          reason: "Contains the inner ear (CC BY-NC-SA, University of Dundee); which ear objects come from that model is not documented, so the whole group is left out.",
+        }
+    # By source material (the source author's tissue classes).
+    # Two left eye parts are defective in the source (owner review 9, 2026-12-23): the left zonular
+    # fibres evaluate to a 0.2 mm speck and the left retina is scaled 0.751 (it no longer fits its
+    # eyeball). Like most left objects in Z-Anatomy, they are rebuilt as mirror images of the right.
+    mirrorFrom: { Zonular fibres.l: Zonular fibres.r, Retina.l: Retina.r }
+    # The lens gets its own dark, glossy look so the pupil reads dark, as in a living eye (the clear
+    # media preset made it a white disc).
+    presetByName:
+      - { pattern: "^Lens\\.(l|r)$", preset: lens }
+      - { pattern: "^Cornea\\.(l|r)$", preset: cornea }
+      - { pattern: "^Zonular fibres\\.(l|r)$", preset: zonule-pigment }
+      - { pattern: "^Vitreous body\\.(l|r)$", preset: vitreous-dark }
+    categoryRules:
+      - { materialPattern: "^Nerve", category: nerve, preset: nerve }
+      - {
+          materialPattern: "^(White matter|Brain|Brain-Inner|Nucleus)",
+          category: cns,
+          preset: nervous-tissue,
+        }
+      - { material: "LCR", category: cns, preset: csf }
+      - { material: "Fascia", category: meninx, preset: meninges }
+      - { material: "Cartilage", category: meninx, preset: meninges }
+      - { material: "Artery", category: cns, preset: artery }
+      - { material: "Gland", category: gland, preset: gland }
+      - { material: "Mucosa", category: eye, preset: mucosa }
+      - { material: "Ligament", category: eye, preset: ligament }
+      - { material: "Orbicularis/Constrictor", category: eye, preset: ligament }
+      - { material: "Cornea", category: eye, preset: eye-clear }
+      - { material: "Iris", category: eye, preset: iris }
+      - { material: "Eye", category: eye, preset: sclera }
+      - { category: nerve, preset: nerve }
+    depthLayer: viscera
+    # Nerves are thin in the source (median radius ≤ 1.5 mm): the two smaller tube tiers.
+    curves:
+      - { minRadius: 0.004, bevelResolution: 6, resolutionU: 8 }
+      - { minRadius: 0.001, bevelResolution: 3, resolutionU: 6 }
+      - { minRadius: 0.0005, bevelResolution: 1, resolutionU: 3 }
+      # Under 0.5 mm radius: 4 sides, 2 segments per span (a pixel or two wide at normal distances; ADR 0015).
+      - { minRadius: 0, bevelResolution: 0, resolutionU: 2 }
+    subdivide: { below: 1600, twiceBelow: 300 }
+    shortLabels:
+      - {
+          pattern: "^Autonomic division of peripheral nervous system$",
+          replace: "Autonomic division",
+        }
+    chunks:
+      nervous.sense-organs: ["Sense organs.g"]
+      nervous.peripheral: ["Peripheral nervous system.g"]
+      nervous.central: ["*"]
+
+  respiratory:
+    # Lungs (five lobes), pleura, trachea and bronchi to the segmental level, epiglottis and nasal
+    # mucosa (Phase 4, ADR 0023). Z-Anatomy files some of these under other collections (the
+    # epiglottis under "Digestive system"), so the whole visceral collection is exported and only
+    # what sits under the respiratory group (and the pleura's group) is kept.
+    collection: "8: Visceral systems"
+    onlyUnderRoot: true
+    rootGroup: "Respiratory system.g"
+    # The pleura sits in the source's "Thoracic cavity" group, outside the respiratory group.
+    extraRoots: ["Thoracic cavity.g"]
+    zoatomySystem: respiratory
+    # By source material. The lung lobes carry slots "Lung-1" … "Lung-9" and the bronchi
+    # "Bronchi-1" … "Bronchi-8" (apparently the bronchopulmonary segments); one look each here.
+    categoryRules:
+      - { materialPattern: "^Lung", category: lung, preset: lung }
+      - { materialPattern: "^Bronchi", category: airway, preset: airway }
+      - { material: "Fascia", category: pleura, preset: pleura }
+      - { material: "Cartilage", category: airway, preset: cartilage }
+      - { material: "Mucosa", category: airway, preset: mucosa }
+      - { category: lung, preset: lung }
+    depthLayer: viscera
+    # Bronchi are bevelled curves: tube resolution by size, as for vessels and nerves.
+    curves:
+      - { minRadius: 0.004, bevelResolution: 6, resolutionU: 8 }
+      - { minRadius: 0.001, bevelResolution: 3, resolutionU: 6 }
+      - { minRadius: 0, bevelResolution: 1, resolutionU: 3 }
+    subdivide: { below: 1600, twiceBelow: 0 }
+    lod: { ratio: 0.3, maxError: 0.0008, minTriangles: 2000 }
+    chunks:
+      respiratory.lungs: ["*"]
+
+  digestive:
+    # Whole digestive system from Z-Anatomy (owner decision 2026-12-23, ADR 0024): it fits our body
+    # exactly. HuBMAP's abdominal organs come from a body with a much deeper abdomen and would need
+    # deforming; they stay a possible later upgrade.
+    collection: "8: Visceral systems"
+    onlyUnderRoot: true
+    rootGroup: "Digestive system.g"
+    zoatomySystem: digestive
+    exclude:
+      - { pattern: "-profile$", reason: "Bevel profile curve (construction helper), not anatomy." }
+    # Gaps filled without new geometry (ADR 0024; BodyParts3D, checked first, adds nothing usable).
+    # The source's single small-intestine curve ("Jejunum") runs from the ileocaecal junction (its
+    # start) to the duodenojejunal flexure: split at the control point nearest three-fifths of its
+    # length from that start (ileum: lower three-fifths; jejunum: upper two-fifths).
+    splitCurves:
+      - { name: Jejunum, fraction: 0.6, first: Ileum, rest: Jejunum }
+    # Owner decision (2026-12-23): the source's "Sigmoid colon" mesh is the rectum (it lies where the
+    # rectum begins and is BodyParts3D's "rectum", FMA14544).
+    rename: { Sigmoid colon: Rectum }
+    # The pancreas is also an endocrine gland (pancreatic islets): a second system, not a copy.
+    alsoSystems:
+      - { pattern: "^Pancreas$", systems: [endocrine] }
+    # The source stomach has a deliberate round cutaway window filled by this mucosa (rugae), a
+    # geometry-nodes object that was skipped until 2026-12-24 (owner review A1).
+    presetByName:
+      - { pattern: "^Mucosa of stomach$", preset: mucosa }
+    externalIds:
+      - { name: Rectum, fma: FMA14544 }
+    # The ascending colon mesh reaches below the ileal entry: the part below is the caecum. The
+    # descending colon mesh continues past the pelvic brim to the rectum: the part in the true
+    # pelvis is the sigmoid colon (brim measured from our skeleton).
+    splitMeshes:
+      - { name: Ascending colon, below: Caecum, above: Ascending colon, atCurveStart: Jejunum }
+      - {
+          name: Descending colon,
+          below: Sigmoid colon,
+          above: Descending colon,
+          plane: pelvic-brim,
+        }
+    # The flexures have no mesh of their own: named regions where the colon meshes meet.
+    regions:
+      - {
+          name: Right colic flexure,
+          between: [Ascending colon, Transverse colon],
+          synonyms: [Hepatic flexure],
+        }
+      - {
+          name: Left colic flexure,
+          between: [Transverse colon, Descending colon],
+          synonyms: [Splenic flexure],
+        }
+    notes:
+      - name: Ileum
+        text: "The boundary with the jejunum is approximate: there is no sharp line between them. This model's small intestine is one tube, divided near three-fifths of its length from the ileocaecal junction, since the ileum is about the lower three-fifths of the small intestine beyond the duodenum."
+        sources: [eb1911-alimentary-canal]
+      - name: Jejunum
+        text: "The boundary with the ileum is approximate: there is no sharp line between them. This model's small intestine is one tube, divided near two-fifths of its length from the duodenojejunal flexure, since the jejunum is about the upper two-fifths of the small intestine beyond the duodenum."
+        sources: [eb1911-alimentary-canal]
+      - name: Caecum
+        text: "Shown as the part of the large intestine below the level where the ileum enters (the ileocaecal junction), cut from the source's ascending colon at that level."
+        sources: [eb1911-alimentary-canal]
+      - name: Ascending colon
+        text: "Its lowest part, below the ileocaecal junction, is shown separately as the caecum."
+        sources: [eb1911-alimentary-canal]
+      - name: Stomach
+        text: "The round opening in the front wall is a cutaway window in the source model (Z-Anatomy) that shows the mucosa inside; it is not a natural opening. The stomach's natural openings are the cardiac orifice, from the oesophagus, and the pylorus, to the duodenum."
+        sources: [z-anatomy, eb1911-alimentary-canal]
+      - name: Mucosa of stomach
+        text: "Seen through a cutaway window in the front wall of the stomach (a feature of the source model, Z-Anatomy, not a natural opening)."
+        sources: [z-anatomy]
+      - name: Rectum
+        text: 'Z-Anatomy labels this mesh "Sigmoid colon". It is shown as the rectum: it lies in front of the sacrum from about the level of the third sacral segment downward, where the rectum begins, and BodyParts3D names the same shape the rectum (FMA14544). The anal canal below it is not modelled.'
+        sources: [eb1911-alimentary-canal, bodyparts3d-4-0]
+      - name: Sigmoid colon
+        text: "The boundary is approximate: cut from the source's descending colon where it crosses the pelvic brim (the plane through the sacral promontory and the top of the pubic symphysis). The part in the true pelvis, down to the rectum, is shown as the sigmoid colon."
+        sources: [eb1911-alimentary-canal]
+      - name: Descending colon
+        text: "Its part in the true pelvis, below the pelvic brim, is shown separately as the sigmoid colon; the boundary is approximate."
+        sources: [eb1911-alimentary-canal]
+      - name: Right colic flexure
+        text: "Marked as the place where the ascending and transverse colon meet; it has no 3D model of its own."
+        sources: [eb1911-alimentary-canal]
+      - name: Left colic flexure
+        text: "Marked as the place where the transverse and descending colon meet; it has no 3D model of its own."
+        sources: [eb1911-alimentary-canal]
+    categoryRules:
+      - { material: "Intestine", category: canal, preset: digestive-tract }
+      - { materialPattern: "^Organ", category: liver, preset: liver }
+      - { material: "Gallbladder", category: biliary, preset: gallbladder }
+      - { material: "Mucosa", category: canal, preset: mucosa }
+      - { material: "Gland", category: gland, preset: gland }
+      - { material: "Ligament", category: canal, preset: ligament }
+      - { category: canal, preset: digestive-tract }
+    depthLayer: viscera
+    curves:
+      - { minRadius: 0.004, bevelResolution: 6, resolutionU: 8 }
+      - { minRadius: 0.001, bevelResolution: 3, resolutionU: 6 }
+      - { minRadius: 0, bevelResolution: 1, resolutionU: 3 }
+    subdivide: { below: 1600, twiceBelow: 0 }
+    lod: { ratio: 0.3, maxError: 0.0008, minTriangles: 2000 }
+    chunks:
+      digestive.organs: ["*"]
+
+  reproductive:
+    # Male genital organs from Z-Anatomy (owner, 2026-12-24; ADR 0027). Provenance checked part by
+    # part: testes, epididymides, seminal glands, prostate and the penis parts are BodyParts3D-derived
+    # (CC BY 4.0, via Z-Anatomy CC BY-SA 4.0); the ductus deferentes and ejaculatory ducts are
+    # Z-Anatomy's own curves (CC BY-SA 4.0). None is credited to an outside model.
+    collection: "8: Visceral systems"
+    onlyUnderRoot: true
+    rootGroup: "Genital systems.g"
+    zoatomySystem: reproductive
+    exclude:
+      - {
+          pattern: "^Prostate$",
+          reason: "Replaced by HuBMAP's prostate (owner, 2026-12-24): this one sits about 20 mm below our (HuBMAP) prostatic urethra.",
+        }
+      - {
+          pattern: "^(Seminal gland|Ejaculatory duct)\\.(l|r)$",
+          reason: "Replaced by HuBMAP's (owner, 2026-12-24): these sat about 20 mm low against the HuBMAP prostate and bladder.",
+        }
+    categoryRules:
+      - { material: "Gland", category: gland, preset: gland }
+      - { material: "Ductus", category: duct, preset: genital-duct }
+      - { category: genital, preset: erectile-tissue }
+    presetByName:
+      - { pattern: "^Testis\\.(l|r)$", preset: testis }
+      - { pattern: "^Spongy urethra$", preset: urinary-tract }
+    # The testes are also endocrine glands: a second system, not a copy. The urethra is shared with
+    # the urinary system.
+    alsoSystems:
+      - { pattern: "^Testis\\.(l|r)$", systems: [endocrine] }
+      - { pattern: "^Spongy urethra$", systems: [urinary] }
+    # The spongy urethra (owner, 2026-12-24, later; ADR 0027): Z-Anatomy's own urethra beyond the
+    # plane where it enters the bulb of the corpus spongiosum (the same plane that ends HuBMAP's
+    # membranous part, sources/hubmap-hra.yaml). Checked first: 3.5 mm of its 202 mm centreline lies
+    # outside the corpus spongiosum and glans, at most 0.25 mm, at the external orifice. The
+    # proximal half lies outside this system's root group, so it is not imported (HuBMAP's prostatic
+    # and membranous parts are used). It hangs under the urethra group of the urinary tree.
+    splitMeshes:
+      - {
+          name: Urethra,
+          below: Urethra (proximal part),
+          above: Spongy urethra (untrimmed),
+          plane: { point: [-0.005, 0.807, 0.004], normal: [0.03, -0.54, 0.84] },
+        }
+      # Its end was cut square to the tube but the glans surface is tilted 37°, so a small stub
+      # stuck out under the glans (owner, 2026-12-24). Trimmed flush: a local cut along the glans
+      # surface (local PCA plane of the glans at the opening), 0.3 mm inside it.
+      - {
+          name: Spongy urethra (untrimmed),
+          below: Spongy urethra,
+          above: Spongy urethra beyond the glans,
+          plane:
+            { point: [0.0006, 0.7455, 0.0871], normal: [-0.007, -0.883, -0.469], radius: 0.006 },
+        }
+    # (The trimmed-off stub, "Spongy urethra beyond the glans", lies outside the root group, so it
+    # is not imported; neither is "Urethra (proximal part)".)
+    adopt:
+      - { name: Spongy urethra, parent: hs.group.urethra }
+    notes:
+      - name: Genital systems.g
+        text: "The bulbourethral glands and the coverings of the spermatic cord are not in any of the source models (Z-Anatomy, HuBMAP), so they are not shown."
+        sources: [z-anatomy, hubmap-hra-v2]
+      - name: Ductus deferens.l
+        text: "This duct (Z-Anatomy) ends about 20 mm short of the seminal gland (HuBMAP): a limit of the sources. HuBMAP's own left duct reaches the gland, but in the source it is about 0.3 mm thick and turns back on itself before the bladder, so it is not used."
+        sources: [z-anatomy, hubmap-hra-v2]
+      - name: Ductus deferens.r
+        text: "This duct (Z-Anatomy) ends about 10 mm short of the seminal gland (HuBMAP): a limit of the sources. HuBMAP's own right duct reaches the gland but passes through the ileum of this body, so it is not used."
+        sources: [z-anatomy, hubmap-hra-v2]
+      - name: Spongy urethra
+        text: "This part (Z-Anatomy) and the membranous part (HuBMAP) come from different source models; in the body they are one continuous tube. Where they meet, at the bulb of the penis, their centres are about 5 mm apart: a limit of the sources."
+        sources: [z-anatomy, hubmap-hra-v2]
+    depthLayer: viscera
+    curves:
+      - { minRadius: 0.004, bevelResolution: 6, resolutionU: 8 }
+      - { minRadius: 0.001, bevelResolution: 3, resolutionU: 6 }
+      - { minRadius: 0, bevelResolution: 1, resolutionU: 3 }
+    subdivide: { below: 1600, twiceBelow: 0 }
+    lod: { ratio: 0.3, maxError: 0.0008, minTriangles: 2000 }
+    chunks:
+      reproductive.organs: ["*"]
+
+  endocrine:
+    # Endocrine glands from Z-Anatomy (owner, 2026-12-24; ADR 0028). Provenance checked: the
+    # pituitary (adeno- and neurohypophysis) and suprarenal glands are BodyParts3D shapes (surfaces
+    # within 0.3–0.8 mm once aligned), not the excluded brain models; the thyroid and parathyroids
+    # are Z-Anatomy's own (not in BodyParts3D, not credited to an outside model).
+    collection: "8: Visceral systems"
+    # Structures the source does not have (owner review 10).
+    notes:
+      - name: Hypophysis.g
+        text: "The pituitary stalk (infundibulum) is not in the source model (Z-Anatomy), so the gland is shown without it."
+        sources: [z-anatomy]
+    onlyUnderRoot: true
+    rootGroup: "Endocrine glands.g"
+    zoatomySystem: endocrine
+    exclude:
+      - {
+          pattern: "^Pineal gland$",
+          reason: "The HuBMAP/Allen pineal body is already in the atlas (brain); it gets the endocrine system instead of a duplicate.",
+        }
+    categoryRules:
+      - { category: gland, preset: gland }
+    depthLayer: viscera
+    subdivide: { below: 1600, twiceBelow: 0 }
+    lod: { ratio: 0.3, maxError: 0.0008, minTriangles: 2000 }
+    chunks:
+      endocrine.glands: ["*"]
+
+  lymphatic:
+    # Lymphoid organs from Z-Anatomy (owner, 2026-12-24; ADR 0029): about 158 lymph nodes in the
+    # source's regional groups, the spleen, thymus and palatine tonsils. None is credited to an
+    # outside model in Z-Anatomy's README (CC BY-SA 4.0); BodyParts3D has only the spleen and thymus.
+    collection: "6: Lymphoid organs"
+    rootGroup: "Lymphoid organs.g"
+    zoatomySystem: lymphatic
+    categoryRules:
+      - { materialPattern: "^Lymph", category: lymph, preset: lymph-node }
+      - { material: "Organ", category: spleen, preset: spleen }
+      - { material: "Gland", category: thymus, preset: thymus }
+      - { category: lymph, preset: lymph-node }
+    alsoSystems:
+      - { pattern: "^(Left|Right) lobe of thymus$", systems: [endocrine] }
+    notes:
+      - name: Palatine tonsil.l
+        text: "The lingual and pharyngeal tonsils are not in the source model (Z-Anatomy); only the palatine tonsils are shown."
+        sources: [z-anatomy]
+      - name: Palatine tonsil.r
+        text: "The lingual and pharyngeal tonsils are not in the source model (Z-Anatomy); only the palatine tonsils are shown."
+        sources: [z-anatomy]
+      - name: Lymphoid organs.g
+        text: "The lymphatic vessels are not modelled: no free source has the thoracic duct, the cisterna chyli, the lymphatic trunks or the right lymphatic duct. They are known gaps; the lymph nodes and lymphoid organs are shown."
+        sources: [z-anatomy]
+    depthLayer: viscera
+    subdivide: { below: 1600, twiceBelow: 0 }
+    lod: { ratio: 0.3, maxError: 0.0008, minTriangles: 2000 }
+    chunks:
+      lymphatic.organs: ["*"]
+
+  integumentary:
+    # Z-Anatomy models the skin as 256 body-region tiles with grooves between them. The owner chose a
+    # continuous skin (2026-12-18, ADR 0012): the tiles are fused into one closed surface (voxel
+    # remesh closes the grooves), decimated; hair and nails stay separate structures.
+    collection: "9: Regions of human body"
+    rootGroup: "Regions of human body.g"
+    rootName: "Integumentary system"
+    keepGroups: ["Hairs.g"]
+    zoatomySystem: integumentary
+    # The scrotum is modelled as part of the continuous skin (no mesh of its own): a named region of
+    # the skin, measured where the skin lies within 15 mm of the testes and epididymides (owner
+    # review D11, 2026-12-24; ADR 0027).
+    regions:
+      - {
+          name: Scrotum,
+          between: [Skin, "Testis.l|Testis.r|Epididymis.l|Epididymis.r"],
+          otherExport: reproductive,
+          contact: 0.015,
+          hostOnly: true,
+        }
+    notes:
+      - name: Auricle.l
+        text: "The auditory ossicles and the inner ear are not shown: in the source model (Z-Anatomy) the inner ear has a non-commercial licence and the ossicles have no clear licence, so both are left out."
+        sources: [z-anatomy]
+      - name: Auricle.r
+        text: "The auditory ossicles and the inner ear are not shown: in the source model (Z-Anatomy) the inner ear has a non-commercial licence and the ossicles have no clear licence, so both are left out."
+        sources: [z-anatomy]
+      - name: Scrotum
+        text: "Part of the continuous skin surface in this model, shown as a named region with no 3D model of its own. Its extent is approximate: the skin around the testes and epididymides."
+        sources: [z-anatomy]
+    # The auricle (Z-Anatomy's "Auricular region.g": helix, antihelix, concha, lobule…) is made of
+    # open tiles. A voxel remesh lost every fold thinner than the voxel and left a ring around a hole
+    # (owner review 11, 2026-12-24), so these are joined instead: seams welded, one smoothing
+    # levels, and a 1 mm thickness so the sheet is closed. The rest of the skin is fused at 1.5 mm,
+    # including the skin in front of and behind the ear, so it runs on under the auricle's base (a
+    # separate rim left slits at the ear's front edge, owner review C9).
+    merge:
+      skipMaterials: ["Black", "Nail"]
+      groups:
+        - {
+            name: "Auricle.l",
+            mode: join,
+            chainIncludes: "Auricular region.g",
+            nameSuffix: ".l",
+            excludePattern: "^(Auricular region|Posterior auricular groove)\\.",
+            weld: 0.0002,
+            thickness: 0.001,
+            levels: 1,
+          }
+        - {
+            name: "Auricle.r",
+            mode: join,
+            chainIncludes: "Auricular region.g",
+            nameSuffix: ".r",
+            excludePattern: "^(Auricular region|Posterior auricular groove)\\.",
+            weld: 0.0002,
+            thickness: 0.001,
+            levels: 1,
+          }
+        # thicken: tiles the source leaves without its usual 3 mm solidify (the dorsal skin of the
+        # toes) get it, so the remesh keeps them (owner review 7: the toes were uncovered).
+        - { name: "Skin", voxel: 0.0015, targetTris: 280000, thicken: 0.003 }
+    categoryRules:
+      - { material: "Black", category: hair, preset: hair }
+      - { material: "Nail", category: nail, preset: nail }
+      - { category: skin, preset: skin }
+    depthLayer: integument
+    # The skin's inner-wall vertices are marked (_INNER), so the app lifts only its outer wall in
+    # front of what pokes through it, also in a cross-section (owner review 7, ADR 0036).
+    # The auricles are not marked (owner review 11): a 1 mm sheet with no opening to look into,
+    # too thin for the 2.5 mm body solid, so the test marked patches of their visible surface.
+    innerWall: { body: Skin, meshes: [Skin] }
+    # Hair and nails are low-poly: one smooth level (the head hair is dense already).
+    subdivide: { below: 6000, twiceBelow: 0 }
+    chunks:
+      integumentary.surface: ["*"]

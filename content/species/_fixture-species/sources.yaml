@@ -1,0 +1,4 @@
+- id: fixture-generated
+  kind: generated
+  title: "Zoatomy test fixture (invented placeholder data, not anatomy)"
+  note: "Written by hand for automated tests. Describes no real organism."

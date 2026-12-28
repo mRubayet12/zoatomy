@@ -1,0 +1,414 @@
+# Import summary: homo-sapiens / joint-capsules
+
+Source: Z-Anatomy commit `4a317a3`, collection "3: Joints".
+
+- Meshes imported: 32 (48,748 triangles before optimization)
+- Groups: 15 from the source hierarchy, plus 16 left/right pair groups
+- Structures with a TA2 Latin name: 26 of 63
+- part_of relations (mesh parented to mesh in the source): 0
+- Not watertight: 20 meshes
+
+## Excluded
+
+- Acetabular labrum.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Acetabular labrum.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Acromioclavicular ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Acromioclavicular ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Annular ligament of radius.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Annular ligament of radius.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Anterior cruciate ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Anterior cruciate ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Anterior ligament of fibular head.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Anterior ligament of fibular head.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Anterior longitudinal ligament: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Anterior meniscotibial ligament (Lateral meniscus).l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Anterior meniscotibial ligament (Lateral meniscus).r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Anterior meniscotibial ligament (Medial meniscus).l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Anterior meniscotibial ligament (Medial meniscus).r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Anterior sacro-iliac ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Anterior sacro-iliac ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Anterior sternoclavicular ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Anterior sternoclavicular ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Anterior talocalcaneal ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Anterior talocalcaneal ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Anterior talofibular ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Anterior talofibular ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Anterior tibiofibular ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Anterior tibiofibular ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Arcuate popliteal ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Arcuate popliteal ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Articular disc of acromioclavicular joint.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Articular disc of acromioclavicular joint.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Articular disc of distal radio-ulnar joint.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Articular disc of distal radio-ulnar joint.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Articular disc of sternoclavicular joint.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Articular disc of sternoclavicular joint.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Articular disc of temporomandibular joint.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Articular disc of temporomandibular joint.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Calcaneocuboid ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Calcaneocuboid ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Calcaneofibular ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Calcaneofibular ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Calcaneonavicular ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Calcaneonavicular ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Capitohamate interosseous ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Capitohamate interosseous ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Collateral interphalangeal ligaments of foot.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Collateral interphalangeal ligaments of foot.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Collateral interphalangeal ligaments of hand.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Collateral interphalangeal ligaments of hand.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Collateral metacarpophalangeal ligaments.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Collateral metacarpophalangeal ligaments.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Collateral metatarsophalangeal ligaments.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Collateral metatarsophalangeal ligaments.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Conoid ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Conoid ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Coraco-acromial ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Coraco-acromial ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Coracohumeral ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Coracohumeral ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Costoclavicular ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Costoclavicular ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Costotransverse ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Costotransverse ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Cricopharyngeal ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Cricopharyngeal ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Cuneocuboid interosseous ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Cuneocuboid interosseous ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Cuneometatarsal interosseous ligaments.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Cuneometatarsal interosseous ligaments.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Deep part of tibial collateral ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Deep part of tibial collateral ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Deep transverse metacarpal ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Deep transverse metacarpal ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Deep transverse metatarsal ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Deep transverse metatarsal ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Descending part of iliofemoral ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Descending part of iliofemoral ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Dorsal calcaneocuboid ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Dorsal calcaneocuboid ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Dorsal carpometacarpal ligaments.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Dorsal carpometacarpal ligaments.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Dorsal cuboideonavicular ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Dorsal cuboideonavicular ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Dorsal cuneocuboid ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Dorsal cuneocuboid ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Dorsal cuneonavicular ligaments.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Dorsal cuneonavicular ligaments.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Dorsal intercarpal ligaments.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Dorsal intercarpal ligaments.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Dorsal intercuneiform ligaments.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Dorsal intercuneiform ligaments.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Dorsal metacarpal ligaments.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Dorsal metacarpal ligaments.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Dorsal metatarsal ligaments.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Dorsal metatarsal ligaments.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Dorsal radio-ulnar ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Dorsal radio-ulnar ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Dorsal radiocarpal ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Dorsal radiocarpal ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Dorsal scaphotriquetral ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Dorsal scaphotriquetral ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Dorsal tarsometatarsal ligaments.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Dorsal tarsometatarsal ligaments.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Dorsal ulnocarpal ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Dorsal ulnocarpal ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- External intercostal membrane.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- External intercostal membrane.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Fibular collateral ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Fibular collateral ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Frenula capsulae.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Frenula capsulae.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Glenoid labrum.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Glenoid labrum.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Iliolumbar ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Iliolumbar ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Inferior glenohumeral ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Inferior glenohumeral ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Inferior pubic ligament: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Inferior transverse scapular ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Inferior transverse scapular ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Infrapatellar fat pad.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Infrapatellar fat pad.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Interclavicular ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Interclavicular ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intercornual ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intercornual ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intercuneiform interosseous ligaments.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intercuneiform interosseous ligaments.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Internal intercostal membrane.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Internal intercostal membrane.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Interosseous membrane of forearm.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Interosseous membrane of forearm.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Interosseous membrane of leg.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Interosseous membrane of leg.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Interosseous metacarpal ligaments.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Interosseous metacarpal ligaments.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Interosseous sacro-iliac ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Interosseous sacro-iliac ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Interpubic disc: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intersesamoid ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intersesamoid ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Interspinous ligaments: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intertransverse ligaments.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intertransverse ligaments.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intervertebral disc C2-C3: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intervertebral disc C3-C4: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intervertebral disc C4-C5: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intervertebral disc C5-C6: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intervertebral disc C6-C7: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intervertebral disc C7-T1: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intervertebral disc L1-L2: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intervertebral disc L2-L3: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intervertebral disc L3-L4: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intervertebral disc L4-L5: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intervertebral disc L5-S1: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intervertebral disc T1-T2: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intervertebral disc T10-T11: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intervertebral disc T11-T12: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intervertebral disc T12-L1: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intervertebral disc T2-T3: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intervertebral disc T3-T4: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intervertebral disc T4-T5: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intervertebral disc T5-T6: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intervertebral disc T6-T7: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intervertebral disc T7-T8: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intervertebral disc T8-T9: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intervertebral disc T9-T10: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intra-articular ligament of head of rib: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Intra-articular ligament of head of rib.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Ischiofemoral ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Ischiofemoral ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Lateral meniscus.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Lateral meniscus.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Lateral talocalcaneal ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Lateral talocalcaneal ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Lateral temporomandibular ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Lateral temporomandibular ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Lateral thyrohyoid ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Lateral thyrohyoid ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Ligament of head of femur.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Ligament of head of femur.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Ligamenta flava: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Long plantar ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Long plantar ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Lunotriquetral interosseous ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Lunotriquetral interosseous ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Medial meniscus.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Medial meniscus.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Medial talocalcaneal ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Medial talocalcaneal ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Median cricothyroid ligament: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Median thyrohyoid ligament: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Meniscopatellar ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Meniscopatellar ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Metatarsal interosseous ligaments.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Metatarsal interosseous ligaments.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Middle glenohumeral ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Middle glenohumeral ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Nuchal ligament: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Nucleus pulposus C2-C3: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Nucleus pulposus C3-C4: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Nucleus pulposus C4-C5: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Nucleus pulposus C5-C6: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Nucleus pulposus C6-C7: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Nucleus pulposus C7-T1: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Nucleus pulposus L1-L2: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Nucleus pulposus L2-L3: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Nucleus pulposus L3-L4: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Nucleus pulposus L4-L5: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Nucleus pulposus L5-S1: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Nucleus pulposus T1-T2: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Nucleus pulposus T10-T11: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Nucleus pulposus T11-T12: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Nucleus pulposus T12-L1: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Nucleus pulposus T2-T3: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Nucleus pulposus T3-T4: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Nucleus pulposus T4-T5: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Nucleus pulposus T5-T6: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Nucleus pulposus T6-T7: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Nucleus pulposus T7-T8: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Nucleus pulposus T8-T9: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Nucleus pulposus T9-T10: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Oblique cord.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Oblique cord.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Oblique popliteal ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Oblique popliteal ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Obturator membrane.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Obturator membrane.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Palmar capitohamate ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Palmar capitohamate ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Palmar carpometacarpal ligaments.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Palmar carpometacarpal ligaments.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Palmar interphalangeal ligaments.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Palmar interphalangeal ligaments.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Palmar lunotriquetral ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Palmar lunotriquetral ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Palmar metacarpal ligaments.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Palmar metacarpal ligaments.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Palmar radio-ulnar ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Palmar radio-ulnar ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Palmar scaphotriquetral ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Palmar scaphotriquetral ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Palmar trapezoideocapitate ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Palmar trapezoideocapitate ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Pisohamate ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Pisohamate ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Pisometacarpal ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Pisometacarpal ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Pisotriquetral ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Pisotriquetral ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Plantar calcaneocuboid ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Plantar calcaneocuboid ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Plantar calcaneonavicular ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Plantar calcaneonavicular ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Plantar cuboideonavicular ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Plantar cuboideonavicular ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Plantar cuneocuboid ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Plantar cuneocuboid ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Plantar cuneonavicular ligaments.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Plantar cuneonavicular ligaments.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Plantar intercuneiform ligaments.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Plantar intercuneiform ligaments.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Plantar interphalangeal ligaments.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Plantar interphalangeal ligaments.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Plantar metatarsal ligaments.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Plantar metatarsal ligaments.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Plantar metatarsophalangeal ligaments.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Plantar metatarsophalangeal ligaments.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Plantar tarsometatarsal ligaments.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Plantar tarsometatarsal ligaments.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Popliteofibular ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Popliteofibular ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Posterior cruciate ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Posterior cruciate ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Posterior ligament of fibular head.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Posterior ligament of fibular head.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Posterior longitudinal ligament: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Posterior meniscotibial ligament (Lateral meniscus).l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Posterior meniscotibial ligament (Lateral meniscus).r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Posterior meniscotibial ligament (Medial meniscus).l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Posterior meniscotibial ligament (Medial meniscus).r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Posterior sacro-iliac ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Posterior sacro-iliac ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Posterior sternoclavicular ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Posterior sternoclavicular ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Posterior talocalcaneal ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Posterior talocalcaneal ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Posterior talofibular ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Posterior talofibular ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Posterior tibiofibular ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Posterior tibiofibular ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Posterior tibiotalar ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Posterior tibiotalar ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Pterygospinous ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Pterygospinous ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Pubic symphysis: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Pubofemoral ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Pubofemoral ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Quadrangular membrane.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Quadrangular membrane.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Quadrate ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Quadrate ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Radial collateral ligament of wrist joint.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Radial collateral ligament of wrist joint.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Radial collateral ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Radial collateral ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Radiate carpal ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Radiate carpal ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Radiate ligament of head of rib.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Radiate ligament of head of rib.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Radiocapitate ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Radiocapitate ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Radioscaphocapitate ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Radioscaphocapitate ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Sacrococcygeal symphysis: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Sacrospinous ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Sacrospinous ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Sacrotuberous ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Sacrotuberous ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Scaphocapitate ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Scaphocapitate ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Scapholunate interosseous ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Scapholunate interosseous ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Scaphotrapeziotrapezoidal ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Scaphotrapeziotrapezoidal ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Sphenomandibular ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Sphenomandibular ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Stylohyoid ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Stylohyoid ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Stylomandibular ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Stylomandibular ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Superficial part of tibial collateral ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Superficial part of tibial collateral ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Superior glenohumeral ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Superior glenohumeral ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Superior pubic ligament: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Superior transverse scapular ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Superior transverse scapular ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Supraspinous ligament: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Talocalcaneal interosseous ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Talocalcaneal interosseous ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Talonavicular ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Talonavicular ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Tibiocalcaneal ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Tibiocalcaneal ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Tibionavicular ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Tibionavicular ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Transverse acetabular ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Transverse acetabular ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Transverse humeral ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Transverse humeral ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Transverse ligament of knee.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Transverse ligament of knee.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Transverse part of iliofemoral ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Transverse part of iliofemoral ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Transverse tibiofibular ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Transverse tibiofibular ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Trapeziotrapezoidal interosseous ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Trapeziotrapezoidal interosseous ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Trapezoid ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Trapezoid ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Trapezoideocapitate interosseous ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Trapezoideocapitate interosseous ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Triquetrocapitate ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Triquetrocapitate ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Triquetrohamate ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Triquetrohamate ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Triradiate cartilage.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Triradiate cartilage.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Ulnar collateral ligament of wrist joint.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Ulnar collateral ligament of wrist joint.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Ulnar collateral ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Ulnar collateral ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Ulnocapitate ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Ulnocapitate ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Ulnolunate ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Ulnolunate ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Ulnopisiform ligament: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Ulnopisiform ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Ulnotriquetral ligament.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Ulnotriquetral ligament.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Zona orbicularis.l: Imported with the skeleton or the ligaments, or left out (see the joints import).
+- Zona orbicularis.r: Imported with the skeleton or the ligaments, or left out (see the joints import).
+
+## Skipped by the exporter (no surface to export)
+
+- Labels: 113 texts, 66 anchors
+- nothing else
+
+## Names without a TA2 match (no Latin name shown)
+
+- Articular capsule of acromioclavicular joint
+- Articular capsule of glenohumeral joint
+- Articular capsule of hip joint
+- Articular capsule of interphalangeal joint of great toe
+- Articular capsule of sternoclavicular joint
+- Articular capsule of superior tibiofibular joint
+- Articular capsule of temporomandibular joint
+- Articular capsules of distal interphalangeal joints
+- Articular capsules of distal interphalangeal joints of foot
+- Articular capsules of metatarsophalangeal joints
+- Articular capsules of proximal interphalangeal joints
+- Articular capsules of proximal interphalangeal joints of foot
+- Joint capsules

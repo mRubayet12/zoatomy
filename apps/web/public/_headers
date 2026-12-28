@@ -1,0 +1,12 @@
+# Cloudflare Pages cache headers (CLAUDE.md §4.8).
+# Hashed files are immutable; index.html and the species index must revalidate.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/generated/species/*
+  Cache-Control: public, max-age=31536000, immutable
+/generated/species-index.json
+  Cache-Control: public, max-age=0, must-revalidate
+/
+  Cache-Control: public, max-age=0, must-revalidate
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate

@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+apps/web/public/generated/
+
+# Pipeline intermediates and downloads (CLAUDE.md §1.6)
+.cache/
+assets-pipeline/out/
+assets-downloads/
+assets-pipeline/reports/*
+!assets-pipeline/reports/.gitkeep
+!assets-pipeline/reports/*.summary.md
+
+# Large model files stay out of git (D-16). Blender sources are backed up separately until LFS.
+*.blend
+*.glb
+*.gltf
+*.obj
+*.fbx
+*.stl
+*.zip
+*.tar.gz
+*.7z
+# Blender backup copies
+*.blend1
+*.blend2
+*.blend[0-9]
+
+# Test output
+test-results/
+playwright-report/
+blob-report/
+coverage/
+
+# OS / editor
+.DS_Store
+*.log
+.vscode/*
+!.vscode/extensions.json
+.idea/
+# Packed model archive for the GitHub release (pnpm models:pack)
+dist-models/

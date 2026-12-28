@@ -1,0 +1,109 @@
+# Tubes that must run inside another structure, or clear of one (owner, 2026-12-24; ADR 0030).
+# `pnpm assets:check:containment` measures each by volume (import/containment.ts) on the raw
+# exports in .cache/raw and writes reports/homo-sapiens.containment.summary.md. Names are source
+# names in each export; `pattern` is a regex instead. A check passes when the share of the tube
+# outside (or, for `clear`, inside the obstacle) and the deepest point are within `allow`.
+# `known` records a failure the owner accepted as a known limitation (2026-12-24), with its measured
+# share and depth; the check fails only on a new failure or one that gets worse than that.
+species: homo-sapiens
+defaults: { voxel: 0.0005, allow: { share: 0.02, depth: 0.001 } }
+checks:
+  - name: Spongy urethra inside the corpus spongiosum and glans
+    tube: { export: reproductive, names: [Spongy urethra] }
+    inside: { export: reproductive, names: [Corpus spongiosum of penis, Glans penis] }
+    known:
+      {
+        share: 0.006,
+        depth: 0.0013,
+        reason: "the wall reaches the surface of the thin corpus spongiosum where it enters the bulb and along the shaft",
+      }
+  - name: Prostatic urethra inside the prostate
+    tube: { export: hubmap-urinary, names: [VH_M_prostatic_urethra] }
+    # The zones leave a channel for the urethra: closing (8 voxels, 4 mm) fills it.
+    inside:
+      {
+        export: hubmap-prostate,
+        pattern: "zone|stroma|apex|base_of_prostate|colliculus|utricle",
+        close: 8,
+      }
+    known:
+      {
+        share: 0.126,
+        depth: 0.0021,
+        reason: "HuBMAP's own urethra and prostate zones, at the bladder neck and apex",
+      }
+  - name: Spinal cord inside the spinal dura
+    tube:
+      {
+        export: nervous,
+        names:
+          [
+            White matter of spinal cord,
+            Anterior horn of spinal cord,
+            Posterior horn of spinal cord,
+          ],
+      }
+    # The dura is an open sleeve (open ends and root sleeves): closing (10 voxels, 1 cm) seals it.
+    inside: { export: nervous, names: [Spinal dura], close: 10 }
+    voxel: 0.001
+    known:
+      {
+        share: 0.003,
+        depth: 0.0032,
+        reason: "only the top 3 mm, where the dura's open end is sealed for the measure",
+      }
+  - name: Cauda equina inside the spinal dura
+    tube: { export: nervous, names: [Cauda equina] }
+    inside: { export: nervous, names: [Spinal dura], close: 10 }
+    voxel: 0.001
+    known:
+      {
+        share: 0.856,
+        depth: 0.05,
+        reason: "Z-Anatomy's dura ends near the conus, not at S2 (source gap)",
+      }
+  - name: Central canal inside the spinal cord
+    tube: { export: nervous, names: [Central canal] }
+    inside:
+      {
+        export: nervous,
+        names:
+          [
+            White matter of spinal cord,
+            Anterior horn of spinal cord,
+            Posterior horn of spinal cord,
+          ],
+      }
+    known: { share: 0.027, depth: 0.0006, reason: "shallow, along the cord" }
+  - name: Optic nerve (left) clear of the skull bones
+    tube: { export: nervous, names: [Optic nerve (II).l] }
+    clear:
+      {
+        export: skeletal,
+        names:
+          [
+            Sphenoid bone,
+            Ethmoid bone,
+            Frontal bone,
+            Maxilla.l,
+            Zygomatic bone.l,
+            Lacrimal bone.l,
+            Palatine bone.l,
+          ],
+      }
+  - name: Optic nerve (right) clear of the skull bones
+    tube: { export: nervous, names: [Optic nerve (II).r] }
+    clear:
+      {
+        export: skeletal,
+        names:
+          [
+            Sphenoid bone,
+            Ethmoid bone,
+            Frontal bone,
+            Maxilla.r,
+            Zygomatic bone.r,
+            Lacrimal bone.r,
+            Palatine bone.r,
+          ],
+      }

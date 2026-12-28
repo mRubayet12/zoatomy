@@ -1,0 +1,979 @@
+id: homo-sapiens
+schemaVersion: 1
+displayName: { en: "Human" }
+scientificName: "Homo sapiens"
+variants:
+  - id: male-adult
+    default: true
+    # D-07 (owner, 2026-12-24 review): state the body; a female body needs its own body model.
+    description:
+      {
+        en: "This body is an adult male. A female body is planned as a future project; it needs its own body model, not female organs placed in this one.",
+      }
+# Standard anatomical position (ADR 0002): +Y superior, +Z anterior, +X subject's left; meters;
+# origin on the floor between the feet.
+anatomicalFrame:
+  up: [0, 1, 0]
+  forward: [0, 0, 1]
+  left: [1, 0, 0]
+  units: meters
+  # The soles rest on y = 0 (ADR 0002): the floor shadow sits there.
+  floor: 0
+terminology: TA2
+# Systems are added here as each one is imported (FR-SYS-01 lists all eleven).
+systems:
+  - id: skeletal
+    name: { en: "Skeletal system" }
+    colorSwatch: "#E3D9C3"
+    rootNode: hs.sys.skeletal
+  # Ligaments and joint capsules from Z-Anatomy's joints collection (owner review 8, ADR 0039): each
+  # its own toggle, hidden by default and loaded only when shown.
+  - id: ligaments
+    name: { en: "Ligaments" }
+    colorSwatch: "#CCC8C3"
+    rootNode: hs.sys.ligaments
+    defaultVisible: false
+  - id: joint-capsules
+    name: { en: "Joint capsules" }
+    colorSwatch: "#B9CCDA"
+    rootNode: hs.sys.joint-capsules
+    defaultVisible: false
+  - id: muscular
+    name: { en: "Muscular system" }
+    colorSwatch: "#B0443A"
+    rootNode: hs.sys.muscular
+    # Not part of the default scene: loads when shown (FR-SYS-07).
+    defaultVisible: false
+    # Fasciae wrap the muscles like a shell; shown on request (tree or Show all).
+    defaultHiddenNodes: [hs.group.fasciae]
+  - id: cardiovascular
+    name: { en: "Cardiovascular system" }
+    colorSwatch: "#C42B2B"
+    rootNode: hs.sys.cardiovascular
+    defaultVisible: false
+  - id: nervous
+    name: { en: "Nervous system" }
+    colorSwatch: "#E5C04A"
+    rootNode: hs.sys.nervous
+    defaultVisible: false
+    # Cornea and anterior chamber start translucent so the iris shows through.
+    defaultNodeOpacity:
+      - { node: hs.eye.cornea.l, opacity: 0.25 }
+      - { node: hs.eye.cornea.r, opacity: 0.25 }
+      - { node: hs.eye.anterior-chamber-of-eyeball.l, opacity: 0.2 }
+      - { node: hs.eye.anterior-chamber-of-eyeball.r, opacity: 0.2 }
+  - id: integumentary
+    name: { en: "Integumentary system" }
+    colorSwatch: "#D6A88E"
+    rootNode: hs.sys.integumentary
+    defaultVisible: false
+    # The eyeballs (nervous system) show with the skin, so its eye openings aren't empty (owner
+    # review 13). Display only: they stay in the nervous system and can be hidden on their own.
+    alsoShows: [hs.group.eyeball]
+  # From Z-Anatomy, with the caecum, ileum and colic flexures marked (ADR 0024).
+  - id: digestive
+    name: { en: "Digestive system" }
+    colorSwatch: "#C9A97A"
+    rootNode: hs.sys.digestive
+    defaultVisible: false
+    # The eight liver segments fill the same space as the whole liver (Z-Anatomy keeps both):
+    # shown on request, so the two don't overlap on screen.
+    defaultHiddenNodes:
+      - hs.liver.posterior-segment-of-liver-i
+      - hs.liver.left-posterior-lateral-segment-of-liver-ii
+      - hs.liver.left-anterior-lateral-segment-of-liver-iii
+      - hs.liver.left-medial-segment-of-liver-iv
+      - hs.liver.anterior-medial-segment-of-liver-v
+      - hs.liver.anterior-lateral-segment-of-liver-vi
+      - hs.liver.posterior-lateral-segment-of-liver-vii
+      - hs.liver.posterior-medial-segment-of-liver-viii
+  # From Z-Anatomy: lungs, pleura, trachea and bronchi, epiglottis, nasal mucosa (ADR 0023).
+  - id: respiratory
+    name: { en: "Respiratory system" }
+    colorSwatch: "#8FB8D8"
+    rootNode: hs.sys.respiratory
+    defaultVisible: false
+    # The pleura wraps the lungs like a shell; shown on request (tree or Show all).
+    defaultHiddenNodes: [hs.group.thoracic-cavity]
+  # HuBMAP HRA kidneys, ureters, bladder and urethra placed into the Z-Anatomy body (ADR 0022).
+  - id: urinary
+    name: { en: "Urinary system" }
+    colorSwatch: "#D9A066"
+    rootNode: hs.sys.urinary
+    defaultVisible: false
+    # HuBMAP's urethra end that sticks out beyond Z-Anatomy's glans (ADR 0027).
+  # Z-Anatomy male genital organs (ADR 0027). This body is an adult male; a female body is a future
+  # project that needs its own body model.
+  - id: reproductive
+    name: { en: "Reproductive system" }
+    colorSwatch: "#C98A9A"
+    rootNode: hs.sys.reproductive
+    defaultVisible: false
+  # Z-Anatomy endocrine glands (ADR 0028). The pancreas, testes, pineal body and hypothalamus belong
+  # to their own systems and to this one.
+  - id: endocrine
+    name: { en: "Endocrine system" }
+    colorSwatch: "#B58FC9"
+    rootNode: hs.sys.endocrine
+    defaultVisible: false
+    # Scattered glands: the same faint skeleton when viewed alone (owner check, 2026-12-24).
+    context: [skeletal]
+  # Z-Anatomy lymphoid organs (ADR 0029). No lymphatic vessels in any free source.
+  - id: lymphatic
+    name: { en: "Lymphatic system" }
+    colorSwatch: "#8DB07E"
+    rootNode: hs.sys.lymphatic
+    defaultVisible: false
+    # Small scattered nodes: a faint skeleton behind them when viewed alone (owner, 2026-12-24).
+    context: [skeletal]
+groupings:
+  - id: by-system
+    name: { en: "By system" }
+    default: true
+# Our own navigation tree (owner review 10, decision a): system, then body region, then structure.
+# Z-Anatomy's group headings and their arrangement (shaped by TA2) are not published; left/right
+# pairs keep their shared parent (FR-NAV-06). Regions are the exploded view's (ADR 0040); there is
+# no "back" region (known gap). Wholes: source groups kept as one structure because the source
+# splits one organ, bone or muscle into several meshes; their names are the source's.
+tree:
+  regions:
+    - { id: head }
+    - { id: neck }
+    - { id: thorax }
+    - { id: abdomen }
+    - { id: pelvis }
+    - { id: upper-limb, name: { en: "Upper limb" }, parts: [shoulder, arm, forearm, hand] }
+    - { id: lower-limb, name: { en: "Lower limb" }, parts: [thigh, leg, foot] }
+  several: { name: { en: "Several regions" } }
+  wholes:
+    - hs.group.brain
+    - hs.group.cerebral-hemisphere.l
+    - hs.group.cerebral-hemisphere.r
+    - hs.group.spinal-cord
+    - hs.group.eyeball
+    - hs.group.heart
+    - hs.group.aortic-valve
+    - hs.group.pulmonary-valve
+    - hs.group.right-atrioventricular-valve
+    - hs.group.left-lung
+    - hs.group.right-lung
+    - hs.group.pharynx
+    - hs.group.small-intestine
+    - hs.group.colon
+    - hs.group.hypophysis
+    - hs.group.thymus
+    - hs.group.kidney.l
+    - hs.group.kidney.r
+    - hs.group.renal-pelvis-and-ureter.l
+    - hs.group.renal-pelvis-and-ureter.r
+    - hs.group.urinary-bladder
+    - hs.group.urethra
+    - hs.group.prostate
+    - hs.group.penis
+    - hs.group.sternum
+    - hs.group.pectoralis-major-muscle
+    - hs.group.deltoid-muscle
+    - hs.group.trapezius-muscle
+    - hs.group.biceps-brachii-muscle
+    - hs.group.triceps-brachii-muscle
+    - hs.group.digastric-muscle
+    - hs.group.epicranius-muscle
+    - hs.group.iliopsoas-muscle
+    - hs.group.levator-ani
+    - hs.group.flexor-hallucis-brevis
+    - hs.group.adductor-hallucis
+    - hs.group.thoracolumbar-fascia
+# Labelled as one while zoomed out, then as their parts (labels, owner review 2026-12-24). The source
+# groups named here are not in the published tree (owner review 10): the build turns each into a
+# label-only group (its name and its structures). Their names are TA2 terms via Z-Anatomy; the hand
+# has no source group: a label-only group named from TA2.
+labelGroups:
+  - { node: hs.group.cranium }
+  - { node: hs.group.teeth, bothSides: true }
+  - { node: hs.group.vertebral-column }
+  - { node: hs.group.intervertebral-symphysis }
+  - { node: hs.group.thoracic-skeleton }
+  - { node: hs.group.bones-of-pelvic-girdle }
+  - { node: hs.group.bones-of-foot }
+  - {
+      name: { en: "Bones of hand" },
+      latin: "Ossa manus",
+      source: "TA2",
+      members: "^hs\\.bone\\.(capitate|hamate|lunate|pisiform|scaphoid|trapezium|trapezoid|triquetrum|[a-z]+-metacarpal|(proximal|middle|distal)-phalanx-of-[a-z]+-finger-of-hand)\\.(l|r)$",
+    }
+views:
+  - id: anterior
+    short: "A"
+    label: { en: "Anterior" }
+    direction: [0, 0, 1]
+    up: [0, 1, 0]
+    shortcut: "1"
+  - id: posterior
+    short: "P"
+    label: { en: "Posterior" }
+    direction: [0, 0, -1]
+    up: [0, 1, 0]
+    shortcut: "2"
+  - id: left-lateral
+    short: "L"
+    label: { en: "Left lateral" }
+    direction: [1, 0, 0]
+    up: [0, 1, 0]
+    shortcut: "3"
+  - id: right-lateral
+    short: "R"
+    label: { en: "Right lateral" }
+    direction: [-1, 0, 0]
+    up: [0, 1, 0]
+    shortcut: "4"
+  - id: superior
+    short: "S"
+    label: { en: "Superior" }
+    direction: [0, 1, 0]
+    up: [0, 0, 1]
+    shortcut: "5"
+  - id: inferior
+    short: "I"
+    label: { en: "Inferior" }
+    direction: [0, -1, 0]
+    up: [0, 0, 1]
+    shortcut: "6"
+defaultView: anterior
+depthLayers: [integument, superficial-muscle, deep-muscle, viscera, skeleton]
+# Visibility presets (FR-SYS-08). Systems not listed are hidden. Camera is never changed.
+presets:
+  - id: skeleton
+    label: { en: "Skeleton only" }
+    systems: [{ system: skeletal, visible: true, opacity: 1 }]
+  - id: muscles
+    label: { en: "Muscles only" }
+    systems: [{ system: muscular, visible: true, opacity: 1 }]
+  - id: skeleton-muscles
+    label: { en: "Skeleton and muscles" }
+    systems:
+      - { system: skeletal, visible: true, opacity: 1 }
+      - { system: muscular, visible: true, opacity: 1 }
+  - id: muscles-translucent
+    label: { en: "Skeleton through translucent muscles" }
+    systems:
+      - { system: skeletal, visible: true, opacity: 1 }
+      - { system: muscular, visible: true, opacity: 0.45 }
+  - id: vessels
+    label: { en: "Heart and vessels" }
+    systems: [{ system: cardiovascular, visible: true, opacity: 1 }]
+  - id: vessels-skeleton
+    label: { en: "Vessels with the skeleton" }
+    systems:
+      - { system: skeletal, visible: true, opacity: 1 }
+      - { system: cardiovascular, visible: true, opacity: 1 }
+  - id: nerves-skeleton
+    label: { en: "Nerves with the skeleton" }
+    systems:
+      - { system: skeletal, visible: true, opacity: 1 }
+      - { system: nervous, visible: true, opacity: 1 }
+  - id: skin
+    label: { en: "Skin" }
+    systems: [{ system: integumentary, visible: true, opacity: 1 }]
+  # The skin with the eyeballs, which stay in the nervous system (sense organs); owner review C10.
+  - id: surface-anatomy
+    label: { en: "Surface anatomy" }
+    systems: [{ system: integumentary, visible: true, opacity: 1 }]
+    nodes: [{ node: hs.group.eyeball, visible: true }]
+  - id: skin-translucent
+    label: { en: "Muscles through translucent skin" }
+    systems:
+      - { system: skeletal, visible: true, opacity: 1 }
+      - { system: muscular, visible: true, opacity: 1 }
+      - { system: integumentary, visible: true, opacity: 0.3 }
+relationTypes:
+  - id: part_of
+    label: { en: "Part of" }
+    inverseLabel: { en: "Has parts" }
+    symmetric: false
+  # Muscle relations from Z-Anatomy's own data (owner review 10): relations/muscle-relations.yaml.
+  - id: innervated_by
+    label: { en: "Innervated by" }
+    inverseLabel: { en: "Innervates" }
+    symmetric: false
+  - id: origin
+    label: { en: "Origin" }
+    inverseLabel: { en: "Origin of" }
+    symmetric: false
+  - id: insertion
+    label: { en: "Insertion" }
+    inverseLabel: { en: "Insertion of" }
+    symmetric: false
+  # Neutral (owner review 11): where the source's origin and insertion run opposite to the usual
+  # description, the bones are listed without saying which is which.
+  - id: attachment
+    label: { en: "Attachments" }
+    inverseLabel: { en: "Attachment of" }
+    symmetric: false
+materialPresets:
+  # Clean, smooth, slightly glossy looks (no textures). Stock shaders, except muscle fibers (ADR 0011). Tuned for clarity over
+  # realism at the owner's request; see ADR 0007.
+  - id: bone
+    name: { en: "Bone" }
+    capPriority: 2
+    color: "#EFE6D2"
+    roughness: 0.46
+    metalness: 0
+    clearcoat: 0.28
+    clearcoatRoughness: 0.32
+    sheen: 0.18
+    sheenColor: "#F3DFC4"
+    sheenRoughness: 0.6
+  - id: cartilage
+    name: { en: "Cartilage" }
+    capPriority: 2
+    color: "#D6E3E6"
+    roughness: 0.34
+    metalness: 0
+    clearcoat: 0.35
+    clearcoatRoughness: 0.25
+  - id: tooth
+    name: { en: "Tooth" }
+    capPriority: 2
+    color: "#F6F2E8"
+    roughness: 0.26
+    metalness: 0
+    clearcoat: 0.5
+    clearcoatRoughness: 0.2
+  - id: muscle
+    name: { en: "Muscle" }
+    color: "#A8473D"
+    roughness: 0.5
+    metalness: 0
+    clearcoat: 0.18
+    clearcoatRoughness: 0.4
+    sheen: 0.25
+    sheenColor: "#E08A78"
+    sheenRoughness: 0.5
+    fibers: { period: 0.0014, strength: 0.85 }
+  # Connective tissue: a cool, soft pearl (not bone's warm ivory), with a faint lilac sheen.
+  - id: tendon
+    name: { en: "Tendon" }
+    color: "#D3CFCB"
+    roughness: 0.34
+    metalness: 0
+    clearcoat: 0.3
+    clearcoatRoughness: 0.25
+    sheen: 0.4
+    sheenColor: "#E4D8E6"
+    sheenRoughness: 0.45
+  - id: ligament
+    name: { en: "Ligament" }
+    color: "#CCC8C3"
+    roughness: 0.38
+    metalness: 0
+    clearcoat: 0.25
+    clearcoatRoughness: 0.3
+    sheen: 0.35
+    sheenColor: "#E0D6E3"
+    sheenRoughness: 0.5
+  - id: fascia
+    name: { en: "Fascia" }
+    capPriority: -2
+    capSheet: true
+    color: "#CFCAC4"
+    roughness: 0.42
+    metalness: 0
+    clearcoat: 0.2
+    clearcoatRoughness: 0.35
+  # Joint capsules: a thin sheet around the joint, coloured like the other synovial sheets.
+  - id: joint-capsule
+    name: { en: "Joint capsule" }
+    capPriority: -2
+    capSheet: true
+    color: "#B9CCDA"
+    roughness: 0.3
+    metalness: 0
+    clearcoat: 0.4
+    clearcoatRoughness: 0.2
+  - id: synovial
+    name: { en: "Bursa and tendon sheath" }
+    capPriority: -2
+    capSheet: true
+    color: "#B9CCDA"
+    roughness: 0.3
+    metalness: 0
+    clearcoat: 0.4
+    clearcoatRoughness: 0.2
+  # Vessels (§3.4): arteries red, veins blue; glossy so thin tubes read clearly. Pulmonary arteries
+  # carry deoxygenated blood and pulmonary veins oxygenated blood, coloured as atlases do.
+  - id: artery
+    name: { en: "Artery" }
+    capPriority: 3
+    color: "#C42B2B"
+    roughness: 0.34
+    metalness: 0
+    clearcoat: 0.45
+    clearcoatRoughness: 0.25
+    sheen: 0.2
+    sheenColor: "#F08A80"
+  - id: vein
+    name: { en: "Vein" }
+    capPriority: 3
+    color: "#3C5AA8"
+    roughness: 0.36
+    metalness: 0
+    clearcoat: 0.45
+    clearcoatRoughness: 0.25
+    sheen: 0.2
+    sheenColor: "#8FA6E0"
+  - id: artery-deoxygenated
+    name: { en: "Artery (deoxygenated blood)" }
+    capPriority: 3
+    color: "#4A5FB4"
+    roughness: 0.34
+    metalness: 0
+    clearcoat: 0.45
+    clearcoatRoughness: 0.25
+  - id: vein-oxygenated
+    name: { en: "Vein (oxygenated blood)" }
+    capPriority: 3
+    color: "#B8343A"
+    roughness: 0.36
+    metalness: 0
+    clearcoat: 0.45
+    clearcoatRoughness: 0.25
+  - id: myocardium
+    name: { en: "Heart muscle" }
+    capPriority: 1
+    color: "#9C3A35"
+    roughness: 0.45
+    metalness: 0
+    clearcoat: 0.25
+    clearcoatRoughness: 0.35
+    sheen: 0.3
+    sheenColor: "#E0907E"
+  - id: valve
+    name: { en: "Heart valve" }
+    capPriority: 2
+    color: "#E0D2C8"
+    roughness: 0.35
+    metalness: 0
+    clearcoat: 0.3
+    clearcoatRoughness: 0.25
+  # Nervous system: nerves yellow (§3.4); neural tissue a soft pinkish grey.
+  - id: nerve
+    name: { en: "Nerve" }
+    capPriority: 3
+    # Owner review 9: nerve ends cut across inside the brainstem and cord read as yellow specks.
+    capMinPx: 8
+    color: "#E2BE48"
+    roughness: 0.4
+    metalness: 0
+    clearcoat: 0.35
+    clearcoatRoughness: 0.3
+    sheen: 0.3
+    sheenColor: "#F5DF8E"
+  - id: nervous-tissue
+    name: { en: "Neural tissue" }
+    capPriority: 1
+    color: "#DCC6BC"
+    roughness: 0.5
+    metalness: 0
+    sheen: 0.3
+    sheenColor: "#F0DCD2"
+  - id: csf
+    name: { en: "Cerebrospinal fluid space" }
+    capPriority: 2
+    color: "#A9CBE0"
+    roughness: 0.3
+    metalness: 0
+  - id: meninges
+    name: { en: "Meninges" }
+    capPriority: -2
+    capSheet: true
+    color: "#D6CBC0"
+    roughness: 0.42
+    metalness: 0
+    clearcoat: 0.2
+    clearcoatRoughness: 0.35
+  - id: gland
+    name: { en: "Gland" }
+    capPriority: 1
+    color: "#D49A86"
+    roughness: 0.5
+    metalness: 0
+    sheen: 0.3
+    sheenColor: "#F0B9A6"
+  - id: mucosa
+    name: { en: "Mucosa" }
+    capPriority: 1
+    color: "#D9898A"
+    roughness: 0.35
+    metalness: 0
+    clearcoat: 0.3
+    clearcoatRoughness: 0.25
+  - id: sclera
+    name: { en: "Sclera" }
+    capPriority: 2
+    color: "#F1EEE8"
+    roughness: 0.3
+    metalness: 0
+    clearcoat: 0.5
+    clearcoatRoughness: 0.15
+  # Matte (owner review 2026-12-24): a clearcoat lit the iris's rolled outer rim at grazing angles,
+  # a pale sliver above the iris inside the dark limbal ring. The cornea keeps the eye's gloss.
+  # Owner review 7: the sliver remained; found by hiding the eye's parts one at a time (only hiding
+  # the iris removes it, perf/eye-parts.spec.ts). It is the ordinary highlight on that rim at a
+  # grazing angle, so the iris has none (specular 0).
+  - id: iris
+    name: { en: "Iris" }
+    capPriority: 2
+    color: "#6E5A48"
+    roughness: 0.6
+    metalness: 0
+    specular: 0
+  # The lens: dark and glossy, so the pupil reads dark as in a living eye (owner review 9).
+  # Matte black: seen through the pupil, any gloss on it greyed the pupil (owner review C8).
+  - id: lens
+    name: { en: "Lens" }
+    capPriority: 2
+    color: "#030405"
+    roughness: 1
+    metalness: 0
+  # The cornea is drawn at 25 % opacity (picking threshold): a dark, glossy veil, so the pupil reads
+  # dark and the cornea shows mainly as a highlight (owner review 9). A pale veil greyed the pupil.
+  - id: cornea
+    name: { en: "Cornea" }
+    capPriority: 2
+    color: "#0B0D0F"
+    roughness: 0.05
+    metalness: 0
+    clearcoat: 1
+    clearcoatRoughness: 0.03
+  # Zonular fibres (owner, 2026-12-24; ADR 0026): hidden, they left a pale gap around the iris, so
+  # they show in a dark pigment colour and read as the dark limbal ring; selected or isolated, they
+  # take their natural colour (the ligament preset).
+  - id: zonule-pigment
+    name: { en: "Zonular fibres (normal view)" }
+    capPriority: 2
+    color: "#2E2622"
+    roughness: 0.7
+    metalness: 0
+    naturalPreset: ligament
+  # The vitreous body shows between the dark zonular fibres; drawn dark like the pupil, it reads as
+  # the eye's dark interior; its natural colour returns when selected or isolated (owner,
+  # 2026-12-24; ADR 0026).
+  - id: vitreous-dark
+    name: { en: "Vitreous body (normal view)" }
+    capPriority: 2
+    color: "#0B0D0F"
+    roughness: 1
+    metalness: 0
+    naturalPreset: eye-clear
+  - id: eye-clear
+    name: { en: "Clear media of the eye" }
+    capPriority: 2
+    color: "#DCEAF0"
+    roughness: 0.08
+    metalness: 0
+    clearcoat: 0.8
+    clearcoatRoughness: 0.05
+  # Skin: a neutral, slightly desaturated warm tone; sheen as a soft subsurface-like glow.
+  - id: skin
+    name: { en: "Skin" }
+    capPriority: -3
+    capSheet: true
+    color: "#D6A88E"
+    roughness: 0.55
+    metalness: 0
+    sheen: 0.6
+    sheenColor: "#F0B9A0"
+    sheenRoughness: 0.55
+    clearcoat: 0.08
+    clearcoatRoughness: 0.5
+    # Opaque skin hides what pokes through it by up to 9 mm (owner review 7, ADR 0036): the
+    # deepest crossing is 8.4 mm (pnpm assets:check:skin). Hair and nails, which lie on the skin,
+    # get the same lift so they keep their order with it.
+    surfaceLift: 0.009
+    # The skin's inside, seen through the ear slits, inner eye corners, nostrils and lips (owner
+    # review 10): a muted skin tone a little darker than the outside, instead of a dark shadow.
+    innerColor: "#B88A73"
+  - id: hair
+    name: { en: "Hair" }
+    capPriority: -3
+    color: "#3B302B"
+    roughness: 0.72
+    metalness: 0
+    sheen: 0.4
+    sheenColor: "#8C7466"
+    surfaceLift: 0.009
+  - id: nail
+    name: { en: "Nail" }
+    capPriority: -3
+    color: "#E6C8BC"
+    roughness: 0.3
+    metalness: 0
+    clearcoat: 0.5
+    clearcoatRoughness: 0.2
+    surfaceLift: 0.009
+  # Digestive system (ADR 0024): gut wall a warm muted pink; liver deep red-brown; gallbladder and
+  # bile duct green, as atlases show them. Pancreas and salivary glands use "gland".
+  - id: digestive-tract
+    name: { en: "Digestive tract" }
+    capPriority: 1
+    color: "#D39A8C"
+    roughness: 0.42
+    metalness: 0
+    clearcoat: 0.3
+    clearcoatRoughness: 0.3
+    sheen: 0.3
+    sheenColor: "#F0C0B2"
+  - id: liver
+    name: { en: "Liver" }
+    capPriority: 1
+    color: "#7D3A30"
+    roughness: 0.38
+    metalness: 0
+    clearcoat: 0.4
+    clearcoatRoughness: 0.22
+    sheen: 0.25
+    sheenColor: "#C9786A"
+  - id: gallbladder
+    name: { en: "Gallbladder" }
+    capPriority: 1
+    color: "#5F7F45"
+    roughness: 0.35
+    metalness: 0
+    clearcoat: 0.45
+    clearcoatRoughness: 0.2
+  # Respiratory system (ADR 0023): lung a soft rose; airways a pale cartilage cream; the pleura a
+  # pale, cool membrane.
+  - id: lung
+    name: { en: "Lung" }
+    capPriority: 1
+    color: "#D99A96"
+    roughness: 0.5
+    metalness: 0
+    clearcoat: 0.2
+    clearcoatRoughness: 0.35
+    sheen: 0.45
+    sheenColor: "#F4C6BE"
+    sheenRoughness: 0.5
+  - id: airway
+    name: { en: "Airway" }
+    capPriority: 3
+    color: "#E6D9CE"
+    roughness: 0.34
+    metalness: 0
+    clearcoat: 0.4
+    clearcoatRoughness: 0.22
+    sheen: 0.25
+    sheenColor: "#F5E6DA"
+  - id: pleura
+    name: { en: "Pleura" }
+    capPriority: -2
+    capSheet: true
+    color: "#D9D2CF"
+    roughness: 0.35
+    metalness: 0
+    clearcoat: 0.35
+    clearcoatRoughness: 0.25
+  # Urinary system (ADR 0022): kidney a deep reddish brown, the medulla darker; the urinary tract
+  # (calyces, pelvis, ureter, urethra) a pale cream; the bladder wall a muted pink.
+  - id: kidney
+    name: { en: "Kidney" }
+    capPriority: 1
+    color: "#8E3F37"
+    roughness: 0.4
+    metalness: 0
+    clearcoat: 0.35
+    clearcoatRoughness: 0.25
+    sheen: 0.3
+    sheenColor: "#D9897A"
+  - id: renal-medulla
+    name: { en: "Renal medulla" }
+    capPriority: 2
+    color: "#6E2E2C"
+    roughness: 0.45
+    metalness: 0
+    clearcoat: 0.25
+    clearcoatRoughness: 0.3
+  # Male genital organs (ADR 0027): natural, muted tones like the other organ presets.
+  - id: erectile-tissue
+    name: { en: "Erectile tissue" }
+    capPriority: 1
+    color: "#BF7C7C"
+    roughness: 0.45
+    metalness: 0
+    sheen: 0.3
+    sheenColor: "#E6A9A3"
+  - id: testis
+    name: { en: "Testis" }
+    capPriority: 1
+    color: "#DCCFC4"
+    roughness: 0.4
+    metalness: 0
+    clearcoat: 0.3
+    clearcoatRoughness: 0.3
+  # Paler and cooler than the urinary tract (#E2CBA4), so the ductus deferens and ureter differ.
+  - id: genital-duct
+    name: { en: "Genital duct" }
+    capPriority: 1
+    color: "#EFEBE4"
+    roughness: 0.38
+    metalness: 0
+    clearcoat: 0.3
+    clearcoatRoughness: 0.3
+  # Lymphoid organs (ADR 0029): lymphatics green (CLAUDE.md §3.4); spleen and thymus natural tones.
+  - id: lymph-node
+    name: { en: "Lymph node" }
+    capPriority: 3
+    color: "#8DB07E"
+    # At least 8 CSS px across on screen when zoomed out, so nodes can be seen and clicked
+    # (display only; owner review 2026-12-24).
+    minScreenPx: 8
+    roughness: 0.5
+    metalness: 0
+    sheen: 0.2
+    sheenColor: "#C3DDB4"
+  - id: spleen
+    name: { en: "Spleen" }
+    capPriority: 1
+    color: "#7A3B4A"
+    roughness: 0.4
+    metalness: 0
+    clearcoat: 0.3
+    clearcoatRoughness: 0.3
+  - id: thymus
+    name: { en: "Thymus" }
+    capPriority: 1
+    color: "#D8B7A2"
+    roughness: 0.5
+    metalness: 0
+    sheen: 0.2
+    sheenColor: "#EED3C2"
+  - id: urinary-tract
+    name: { en: "Urinary tract" }
+    capPriority: 1
+    color: "#E2CBA4"
+    roughness: 0.36
+    metalness: 0
+    clearcoat: 0.4
+    clearcoatRoughness: 0.25
+    sheen: 0.25
+    sheenColor: "#F3E3C4"
+  - id: urinary-bladder
+    name: { en: "Urinary bladder" }
+    capPriority: 1
+    color: "#C98F80"
+    roughness: 0.42
+    metalness: 0
+    clearcoat: 0.3
+    clearcoatRoughness: 0.3
+    sheen: 0.3
+    sheenColor: "#EDB9AA"
+  - id: sinus
+    name: { en: "Sinus (air space)" }
+    capPriority: 1
+    color: "#BFB6A3"
+    roughness: 0.7
+    metalness: 0
+# Body regions for the exploded view (owner review 8, ADR 0040). The asset pipeline gives each
+# structure one region (gltf/run-body-regions.ts): a source group that names the region if there is
+# one; else the regions of the reference bones nearest to its vertices, with the trunk split at the
+# diaphragm and the pelvic brim; the main region is the one most of its vertices fall in.
+bodyRegions:
+  regions:
+    - { id: head, name: { en: Head } }
+    - { id: neck, name: { en: Neck } }
+    - { id: thorax, name: { en: Thorax } }
+    - { id: abdomen, name: { en: Abdomen } }
+    - { id: pelvis, name: { en: Pelvis } }
+    - { id: shoulder, name: { en: Shoulder }, paired: true, parent: thorax }
+    - { id: arm, name: { en: Arm }, paired: true, parent: shoulder }
+    - { id: forearm, name: { en: Forearm }, paired: true, parent: arm }
+    - { id: hand, name: { en: Hand }, paired: true, parent: forearm }
+    - { id: thigh, name: { en: Thigh }, paired: true, parent: pelvis }
+    - { id: leg, name: { en: Leg }, paired: true, parent: thigh }
+    - { id: foot, name: { en: Foot }, paired: true, parent: leg }
+  fromGroups:
+    - region: head
+      nodes:
+        [
+          hs.group.brain,
+          hs.group.muscles-of-head,
+          hs.group.fasciae-of-head,
+          hs.group.lymph-nodes-of-head,
+          hs.group.cranium,
+          hs.group.extracranial-bones-of-head,
+        ]
+    - region: neck
+      nodes: [hs.group.muscles-of-neck, hs.group.cervical-fasciae, hs.group.lymph-nodes-of-neck]
+    - region: thorax
+      nodes: [hs.group.muscles-of-thorax, hs.group.fasciae-of-thorax, hs.group.thoracic-lymph-nodes]
+    - region: abdomen
+      nodes:
+        [hs.group.muscles-of-abdomen, hs.group.fasciae-of-abdomen, hs.group.abdominal-lymph-nodes]
+    - region: pelvis
+      nodes: [hs.group.muscles-of-pelvis, hs.group.perineal-muscles, hs.group.pelvic-lymph-nodes]
+    - region: arm
+      nodes: [hs.group.anterior-compartment-of-arm, hs.group.posterior-compartment-of-arm]
+    - region: forearm
+      nodes: [hs.group.anterior-compartment-of-forearm, hs.group.posterior-compartment-of-forearm]
+    - region: hand
+      nodes: [hs.group.muscles-of-hand, hs.group.tendon-sheaths-of-digits-of-hand]
+    - region: thigh
+      nodes:
+        [
+          hs.group.anterior-compartment-of-thigh,
+          hs.group.medial-compartment-of-thigh,
+          hs.group.posterior-compartment-of-thigh,
+        ]
+    - region: leg
+      nodes:
+        [
+          hs.group.anterior-compartment-of-leg,
+          hs.group.lateral-compartment-of-leg,
+          hs.group.posterior-compartment-of-leg,
+        ]
+    - region: foot
+      nodes: [hs.group.muscles-of-foot]
+  bones:
+    - region: head
+      pattern: "^hs\\.(bone\\.(frontal|parietal|occipital|temporal|sphenoid|ethmoid|(anterior|middle|posterior)-cells-of-ethmoid|inferior-nasal-concha|lacrimal|nasal|maxilla|palatine|zygomatic|vomer|mandible)|tooth\\.|cartilage\\.(nasal-septal|major-alar|lateral-process-of-nasal-septal)|sinus\\.)"
+    - region: neck
+      pattern: "^hs\\.(bone\\.(atlas-c1|axis-c2|vertebra-c\\d|hyoid)|cartilage\\.(thyroid|cricoid|arytenoid|corniculate))"
+    - region: thorax
+      pattern: "^hs\\.(bone\\.(vertebra-t\\d+|[a-z]+-rib|manubrium-of-sternum|body-of-sternum|xiphoid-process)|cartilage\\.costal-)"
+    - region: abdomen
+      pattern: "^hs\\.bone\\.vertebra-l\\d"
+    - region: pelvis
+      pattern: "^hs\\.bone\\.(sacrum|coccyx|hip)\\b"
+    - region: shoulder
+      pattern: "^hs\\.bone\\.(clavicle|scapula)\\."
+    - region: arm
+      pattern: "^hs\\.bone\\.humerus\\."
+    - region: forearm
+      pattern: "^hs\\.bone\\.(radius|ulna)\\."
+    - region: hand
+      pattern: "^hs\\.bone\\.(scaphoid|lunate|triquetrum|pisiform|trapezium|trapezoid|capitate|hamate|[a-z]+-metacarpal|[a-z]+-phalanx-of-[a-z]+-finger-of-hand)\\."
+    - region: thigh
+      pattern: "^hs\\.bone\\.(femur|patella)\\."
+    - region: leg
+      pattern: "^hs\\.bone\\.(tibia|fibula)\\."
+    - region: foot
+      pattern: "^hs\\.bone\\.(talus|calcaneus|navicular|cuboid|[a-z]+-cuneiform|[a-z]+-metatarsal|[a-z]+-phalanx-of-[a-z]+-finger-of-foot|sesamoid-bones-of-foot)\\."
+  trunk:
+    thorax: thorax
+    abdomen: abdomen
+    pelvis: pelvis
+    diaphragm: hs.muscle.diaphragm
+    sacrum: hs.bone.sacrum
+    symphysis: hs.joint.pubic-symphysis
+  # Joint parts move with the bones they touch (a disc between its two vertebrae); a tooth with its
+  # jaw (owner review 8).
+  follow:
+    # The menisci rest on the tibia (attached by the meniscotibial ligaments): they move with it,
+    # not halfway to the femur, where the patella also ends up (owner review 9).
+    - { pattern: "^hs\\.joint\\.(medial|lateral)-meniscus\\.", bones: "^hs\\.bone\\.tibia\\." }
+    - { pattern: "^hs\\.(joint|ligament|capsule)\\." }
+    - { pattern: "^hs\\.tooth\\.", max: 1 }
+  spanShare: 0.6
+  # The mandible hangs below the skull: moved down and a little forward, so the jaw and its teeth
+  # show clear of the maxilla (owner review 8).
+  overrides:
+    - { id: hs.bone.mandible, offset: [0, -0.035, 0.012] }
+
+# Left out of cross-sections (owner review 8): Z-Anatomy's straight and occipital sinuses run
+# through the brainstem's space in the source (2 mm midline tubes), so a midline cut drew them as a
+# line across the brainstem. Their notes say so.
+cutLeaveOut:
+  - {
+      id: hs.vein.straight-sinus,
+      reason: "Source path runs through the midbrain and pons (Z-Anatomy).",
+    }
+  - {
+      id: hs.vein.occipital-sinus,
+      reason: "Source path runs through the medulla oblongata (Z-Anatomy).",
+    }
+assetChunks:
+  - id: skeletal.axial
+    systems: [skeletal]
+  - id: skeletal.appendicular
+    systems: [skeletal]
+  # Joint cartilages with the skeleton: intervertebral discs (owner review 7), menisci, labra,
+  # articular discs, pubic symphysis (owner review 8).
+  - id: skeletal.joints
+    systems: [skeletal]
+  - id: ligaments.joints
+    systems: [ligaments]
+  - id: joint-capsules.joints
+    systems: [joint-capsules]
+  - id: muscular.head-neck
+    systems: [muscular]
+  - id: muscular.trunk
+    systems: [muscular]
+  - id: muscular.upper-limb
+    systems: [muscular]
+  - id: muscular.lower-limb
+    systems: [muscular]
+  - id: muscular.back
+    systems: [muscular]
+  - id: integumentary.surface
+    systems: [integumentary]
+  - id: cardiovascular.heart
+    systems: [cardiovascular]
+  - id: nervous.central
+    systems: [nervous]
+  - id: nervous.peripheral
+    systems: [nervous]
+  - id: nervous.brain
+    systems: [nervous, endocrine]
+  - id: nervous.sense-organs
+    systems: [nervous]
+  - id: cardiovascular.arteries
+    systems: [cardiovascular]
+  - id: cardiovascular.veins
+    systems: [cardiovascular]
+  # Also reproductive: the male urethra belongs to both systems (ADR 0027).
+  - id: urinary.organs
+    systems: [urinary, reproductive]
+  - id: reproductive.organs
+    systems: [reproductive, endocrine]
+  - id: reproductive.prostate
+    systems: [reproductive]
+  - id: endocrine.glands
+    systems: [endocrine]
+  # Also endocrine: the thymus.
+  - id: lymphatic.organs
+    systems: [lymphatic, endocrine]
+  - id: respiratory.lungs
+    systems: [respiratory]
+  # Also endocrine: the pancreas (and in nervous.brain the pineal body and hypothalamus).
+  - id: digestive.organs
+    systems: [digestive, endocrine]
+# Owner review 9: holes in our skin in front of each auricle and at the inner eye corners (ADR 0036).
+# Display only, no geometry added: while the skin and auricles are drawn fully opaque and nothing
+# is cut, exploded or in X-ray, the head and neck behind them are not drawn, so the holes show the
+# skin's inside. Kept: the eyeballs. Structures spanning into these regions (e.g. the vagus nerve)
+# are left out too. Checked with perf/holes.spec.ts (what a ray grid meets first besides the skin).
+skinCover:
+  cover: [hs.skin, hs.skin.auricle.l, hs.skin.auricle.r]
+  regions: [head, neck]
+  keep:
+    - hs.eye.cornea
+    - hs.eye.sclera
+    - hs.eye.iris
+    - hs.eye.lens
+    - hs.eye.anterior-chamber-of-eyeball
+    - hs.eye.anterior-segment-of-eyeball
+    - hs.eye.posterior-segment-of-eyeball
+    - hs.eye.vitreous-body
+    - hs.eye.retina
+    - hs.eye.zonular-fibres
+  reason: "Holes in the skin in front of each auricle and at the inner eye corners show only the skin's inside."
+# Owner review 9: the zonular fibres read as a ring of black spikes around the iris (no ciliary
+# body in the source, ADR 0026). Hidden in the normal view; shown when the iris or sclera is hidden,
+# see-through or cut, or when they are selected, searched or isolated.
+displayHidden:
+  - id: hs.eye.zonular-fibres.l
+    shownWhen: [hs.eye.iris.l, hs.eye.sclera.l]
+    reason: "Read as black spikes around the iris in the front view."
+  - id: hs.eye.zonular-fibres.r
+    shownWhen: [hs.eye.iris.r, hs.eye.sclera.r]
+    reason: "Read as black spikes around the iris in the front view."

@@ -1,0 +1,10 @@
+* text=auto eol=lf
+
+# Model files are binary and must never be committed (D-16: Git LFS deferred, local git only).
+# They are also git-ignored; see .gitignore.
+*.blend binary
+*.glb binary
+*.gltf binary
+*.obj binary
+*.fbx binary
+*.stl binary

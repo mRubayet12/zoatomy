@@ -1,0 +1,289 @@
+# HuBMAP Human Reference Atlas v2.0 (CC BY 4.0), male "united" model (D-10). Used for the brain
+# (owner, 2026-12-19) and the urinary system (Phase 4, ADR 0022); more organs later in Phase 4.
+registryId: hubmap-hra-v2-0-male
+archive:
+  path: assets-downloads/hubmap-hra/3d-vh-m-united.glb.zip
+  sha256: 8e7e941afaf685b13b614586ae078444fdbbdd1ca4ded8cf62b7d766e3fd41d5
+  member: 3d-vh-m-united.glb
+crosswalk:
+  path: assets-downloads/hubmap-hra/asct-b-3d-models-crosswalk.csv
+  sha256: 3c39c2d13d5e44562e7ce291fc4d1111279cef6c92eeefc2b68e20013d0b7f80
+unpackTo: .cache/sources/hubmap
+
+brain:
+  # Source subtree and its crosswalk rows (anatomical_structure_of).
+  root: Allen_brain
+  crosswalkGroup: "#VHMAllenBrain"
+  # In this model the hemisphere labelled "L" lies on the subject's right while the model's other
+  # organs follow the body's sides; mirrored so each region labelled L sits on the subject's left
+  # (owner decision, 2026-12-19; on the owner's anatomy review list).
+  mirrorX: true
+  # Registration into our cranial vault (ADR 0021): translation + uniform scale, the brain's outer
+  # surface kept this far inside the vault's inner surface (meninges and CSF; an estimate).
+  fit:
+    gap: 0.003
+    # Then shrink slightly (at most 5 %) until the brain clears the bone everywhere by this much.
+    minClearance: 0.0005
+    # Only directions above this (y of the unit direction from the brain center) are fitted: the
+    # vault proper, above the orbital roofs and the petrous ridges of the skull base.
+    minDirY: 0.2
+    vaultBones:
+      - Frontal bone
+      - Parietal bone.l
+      - Parietal bone.r
+      - Occipital bone
+      - Temporal bone.l
+      - Temporal bone.r
+      - Sphenoid bone
+      - Ethmoid bone
+  # Catalog placement: the Z-Anatomy source keeps its (excluded) Brain group under the central
+  # nervous system, so ours goes there too.
+  parentGroup: hs.group.central-nervous-system
+  system: nervous
+  material: nervous-tissue
+  depthLayer: viscera
+  chunk: nervous.brain
+  lod: { ratio: 0.3, maxError: 0.0008, minTriangles: 2000 }
+  # The pineal body and hypothalamus are also endocrine (owner, 2026-12-24): a second system.
+  alsoSystems:
+    - { match: "pineal_body|hypothalamus", systems: [endocrine] }
+  # Owner review 2026-12-24 (B3): the gap between the medulla and the cord is a source limit.
+  notes:
+    - node: Allen_pyramidal_part_of_medulla_oblongata_L
+      text: "The medulla oblongata continues into the spinal cord at the foramen magnum. The two source models do not line up exactly here: this medulla (HuBMAP/Allen) ends at the foramen magnum, while the spinal cord model (Z-Anatomy) starts about 11 mm lower and about 10 mm further back. The gap and the offset are limits of the source models, not of the body."
+      sources: [eb1911-brain, eb1911-spinal-cord]
+    - node: Allen_pyramidal_part_of_medulla_oblongata_R
+      text: "The medulla oblongata continues into the spinal cord at the foramen magnum. The two source models do not line up exactly here: this medulla (HuBMAP/Allen) ends at the foramen magnum, while the spinal cord model (Z-Anatomy) starts about 11 mm lower and about 10 mm further back. The gap and the offset are limits of the source models, not of the body."
+      sources: [eb1911-brain, eb1911-spinal-cord]
+    - node: Allen_tegmentum_of_medulla_oblongata_L
+      text: "The medulla oblongata continues into the spinal cord at the foramen magnum. The two source models do not line up exactly here: this medulla (HuBMAP/Allen) ends at the foramen magnum, while the spinal cord model (Z-Anatomy) starts about 11 mm lower and about 10 mm further back. The gap and the offset are limits of the source models, not of the body."
+      sources: [eb1911-brain, eb1911-spinal-cord]
+    - node: Allen_tegmentum_of_medulla_oblongata_R
+      text: "The medulla oblongata continues into the spinal cord at the foramen magnum. The two source models do not line up exactly here: this medulla (HuBMAP/Allen) ends at the foramen magnum, while the spinal cord model (Z-Anatomy) starts about 11 mm lower and about 10 mm further back. The gap and the offset are limits of the source models, not of the body."
+      sources: [eb1911-brain, eb1911-spinal-cord]
+
+# Organ sets placed into the Z-Anatomy body (ADR 0022). `pnpm assets:import:organs` imports each,
+# writing hubmap-<set>.* files; clearance neighbours name raw exports the same way ("skeletal",
+# "hubmap-urinary").
+organSets:
+  urinary:
+    # The whole source subtree: kidneys, renal pelvis, calyces and ureters, bladder, urethra.
+    # Replaces Z-Anatomy's kidney and renal pelvis (CC BY-NC, excluded); Z-Anatomy's own urinary
+    # system (a simpler bladder) is not imported.
+    root: VH_M_urinary_system
+    system: urinary
+    rootId: hs.sys.urinary
+    idPrefix: hs.urinary
+    chunk: urinary.organs
+    depthLayer: viscera
+    lod: { ratio: 0.3, maxError: 0.0008, minTriangles: 2000 }
+    # Display names. Group names come from the crosswalk label, else from the node name; parts from
+    # the node name. These replace a few, keyed by node name (with or without the side): the root,
+    # plurals for groups of lettered parts, and wording for node names that aren't readable as they
+    # stand. On the owner's anatomy review list.
+    names:
+      VH_M_urinary_system: Urinary system # crosswalk: "renal system"
+      VH_M_renal_pelvis_ureter: Renal pelvis and ureter
+      VH_M_calyx: Renal calyces # crosswalk: "kidney calyx" (a group)
+      VH_M_kidney_calyx: Renal calyces
+      VH_M_major_calyx: Major calyces
+      VH_M_minor_calyx: Minor calyces
+      VH_M_renal_papilla: Renal papillae
+      VH_M_renal_pyramid: Renal pyramids
+      VH_M_fundus_of_urinary_bladder_dome: Fundus of urinary bladder (dome)
+      VH_M_fundus_of_urinary_bladder_base1: Fundus of urinary bladder (base)
+      VH_M_membranous_urethra: Membranous part of male urethra
+    # Material preset per part: first pattern that matches the source node name.
+    materials:
+      - { match: "renal_(pyramid|papilla)", preset: renal-medulla }
+      - { match: "kidney|renal_column", preset: kidney }
+      - { match: "calyx|renal_pelvis|ureter_[LR]$|urethra", preset: urinary-tract }
+      - { match: "ureteral_orifice|trigone", preset: mucosa }
+      - { match: "bladder", preset: urinary-bladder }
+    # The male urethra also belongs to the reproductive system (owner review D10, ADR 0027).
+    alsoSystems:
+      - { match: "urethra", systems: [reproductive] }
+    # Urethra (owner, 2026-12-24, later; ADR 0027): HuBMAP's spongy part ran outside Z-Anatomy's
+    # penis. Keep HuBMAP's prostatic and membranous parts; the spongy part (everything beyond the
+    # plane where the urethra enters the bulb of the corpus spongiosum) is left out, and Z-Anatomy's
+    # own spongy urethra is used (sources/z-anatomy.yaml, reproductive). Same plane on both sides.
+    splitParts:
+      - {
+          node: VH_M_other_urethra,
+          point: [-0.005, 0.807, 0.004],
+          normal: [0.03, -0.54, 0.84],
+          name: VH_M_spongy_urethra_hubmap,
+          keepName: VH_M_membranous_urethra,
+          drop: "spongy part: runs outside the Z-Anatomy penis; Z-Anatomy's own spongy urethra is used",
+        }
+    notes:
+      # Owner review 12: Z-Anatomy's intrarenal arteries and veins are not imported (they lie inside
+      # the CC BY-NC kidney model Z-Anatomy used as a reference; ADR 0045). Owner review 13: the
+      # note says only that they are not shown.
+      - node: VH_M_left_kidney
+        text: "The arteries and veins inside the kidney are not shown."
+        sources: [z-anatomy]
+      - node: VH_M_right_kidney
+        text: "The arteries and veins inside the kidney are not shown."
+        sources: [z-anatomy]
+      - node: VH_M_membranous_urethra
+        text: "This part (HuBMAP) and the spongy urethra (Z-Anatomy) come from different source models; in the body they are one continuous tube. Where they meet, at the bulb of the penis, their centres are about 5 mm apart: a limit of the sources."
+        sources: [hubmap-hra-v2, z-anatomy]
+    placement:
+      # Translation + uniform scale from landmark pairs: [HuBMAP node, our skeletal source name].
+      # Area centroids of each bone (vertebra centroids lie almost on one line, so no rotation).
+      frames:
+        upper: # the kidneys' level
+          - [VH_M_thoracic_vertebra_10, Vertebra T10]
+          - [VH_M_thoracic_vertebra_11, Vertebra T11]
+          - [VH_M_thoracic_vertebra_12, Vertebra T12]
+          - [VH_M_lumbar_vertebra_1, Vertebra L1]
+          - [VH_M_lumbar_vertebra_2, Vertebra L2]
+          - [VH_M_lumbar_vertebra_3, Vertebra L3]
+        lower: # the pelvis
+          - [VH_M_lumbar_vertebra_4, Vertebra L4]
+          - [VH_M_lumbar_vertebra_5, Vertebra L5]
+          - [VH_M_sacrum, Sacrum]
+          - ["VH_M_(ilium|ischium|pubis)_compact_bone_L", Hip bone.l]
+          - ["VH_M_(ilium|ischium|pubis)_compact_bone_R", Hip bone.r]
+      # Rigid groups: every node under one of `nodes` moves with the group.
+      groups:
+        - id: kidney-left
+          frame: upper
+          nodes: [VH_M_left_kidney, VH_M_renal_pelvis_L, VH_M_kidney_calyx_L]
+          # Then a small shift. It was fitted so Z-Anatomy's intrarenal arteries and veins lay
+          # inside the kidney (refine: solid = capsule + hilum, closed 1 mm, margin 2 mm, max 2 cm).
+          # Owner review 12 dropped those vessels (they run inside the kidney Z-Anatomy says it used
+          # "as reference"), so the shift that fit gave is kept as a fixed value: the kidneys stay
+          # where they were reviewed.
+          shift: [-0.005625, 0.001, -0.0025]
+        - id: kidney-right
+          frame: upper
+          nodes: [VH_M_right_kidney, VH_M_renal_pelvis_R, VH_M_calyx_R]
+          shift: [0.0065, -0.001125, -0.006875] # see kidney-left
+        - id: pelvis
+          frame: lower
+          nodes: [VH_M_urinary_bladder, VH_M_urethra]
+      # Parts that bend between two groups: `from` at and above `top`, `to` at and below `bottom`
+      # (heights in the source), smooth in between.
+      blends:
+        - {
+            node: VH_M_ureter_L,
+            from: kidney-left,
+            to: pelvis,
+            topOf: VH_M_renal_pelvis_L,
+            bottomOf: VH_M_urinary_bladder,
+          }
+        - {
+            node: VH_M_ureter_R,
+            from: kidney-right,
+            to: pelvis,
+            topOf: VH_M_renal_pelvis_R,
+            bottomOf: VH_M_urinary_bladder,
+          }
+      # Reported in the import summary (share of surface inside each neighbour, and the depth).
+      clearance:
+        - group: kidney-left
+          neighbours:
+            skeletal: [Vertebra T12, Vertebra L1, Vertebra L2, Eleventh rib.l, Twelfth rib.l]
+            muscular: [Psoas major.l, Quadratus lumborum muscle.l, Diaphragm]
+        - group: kidney-right
+          neighbours:
+            skeletal: [Vertebra T12, Vertebra L1, Vertebra L2, Eleventh rib.r, Twelfth rib.r]
+            muscular: [Psoas major.r, Quadratus lumborum muscle.r, Diaphragm]
+        - group: pelvis
+          neighbours:
+            skeletal: [Hip bone.l, Hip bone.r, Sacrum, Coccyx]
+            muscular:
+              [
+                Obturator internus.l,
+                Obturator internus.r,
+                Rectus abdominis muscle.l,
+                Rectus abdominis muscle.r,
+              ]
+        - blend: VH_M_ureter_L
+          neighbours:
+            { skeletal: [Hip bone.l, Vertebra L4, Vertebra L5, Sacrum], muscular: [Psoas major.l] }
+        - blend: VH_M_ureter_R
+          neighbours:
+            { skeletal: [Hip bone.r, Vertebra L4, Vertebra L5, Sacrum], muscular: [Psoas major.r] }
+
+  prostate:
+    # HuBMAP's prostate (owner decision 2026-12-24, ADR 0027): placed with the same "lower" frame as
+    # our HuBMAP bladder and urethra, so it surrounds the prostatic urethra. It joins the Z-Anatomy
+    # reproductive tree; Z-Anatomy's prostate (about 20 mm too low for our urethra) is left out.
+    root: VH_M_male_reproductive_system
+    system: reproductive
+    parent: hs.group.male-internal-genitalia
+    # Ductus deferens (owner, 2026-12-24, final; ADR 0027): Z-Anatomy's whole duct on both sides.
+    # HuBMAP's right duct passes through our ileum; its left duct is about 0.3 mm thick in the source
+    # and turns back on itself (157°) before the bladder, and a redraw along its path stayed kinked.
+    # (HuBMAP labels the two ducts the wrong way round; recorded in ADR 0027, owner-confirmed.)
+    excludeNodes:
+      - {
+          node: VH_M_vas_deferens,
+          reason: "Z-Anatomy's ductus deferens is used on both sides (owner, 2026-12-24): HuBMAP's right duct passes through our ileum; its left duct is about 0.3 mm thick and kinked in the source (ADR 0027).",
+        }
+    idPrefix: hs.genital
+    chunk: reproductive.prostate
+    depthLayer: viscera
+    # The prostatic utricle (60 k triangles) and ducts (32 k each) are over-tessellated.
+    maxPartTriangles: 2000
+    lod: { ratio: 0.3, maxError: 0.0008, minTriangles: 2000 }
+    names:
+      VH_M_prostate_gland: Prostate
+      VH_M_male_genital_duct: Male genital ducts
+      VH_M_seminal_vesicle: Seminal gland
+      VH_M_ejaculatory_duct: Ejaculatory duct
+    # HuBMAP's seminal glands and ejaculatory ducts (owner, 2026-12-24): Z-Anatomy's sat low against
+    # this prostate. The two seminal glands are one piece in the source: divided at HuBMAP's own
+    # midline (the seminal colliculus) by whole triangles; the ejaculatory ducts are two pieces.
+    splitParts:
+      - {
+          node: VH_M_seminal_vesicle,
+          point: [-0.006, 0.85, 0],
+          normal: [1, 0, 0],
+          name: VH_M_seminal_vesicle_L,
+          keepName: VH_M_seminal_vesicle_R,
+        }
+    splitIslands:
+      - {
+          node: VH_M_ejaculatory_duct,
+          left: VH_M_ejaculatory_duct_L,
+          right: VH_M_ejaculatory_duct_R,
+        }
+    synonyms:
+      - { node: VH_M_seminal_vesicle, add: [Seminal vesicle], source: hubmap-hra-v2 }
+    notes:
+      - node: VH_M_seminal_vesicle_L
+        text: "HuBMAP models both seminal glands as one piece; it is divided here at the midline, so the boundary between left and right is approximate."
+        sources: [hubmap-hra-v2]
+      - node: VH_M_seminal_vesicle_R
+        text: "HuBMAP models both seminal glands as one piece; it is divided here at the midline, so the boundary between left and right is approximate."
+        sources: [hubmap-hra-v2]
+    materials:
+      - { match: "duct|utricle|vas_deferens", preset: genital-duct }
+      - { match: ".", preset: gland }
+    placement:
+      frames:
+        lower:
+          - [VH_M_lumbar_vertebra_4, Vertebra L4]
+          - [VH_M_lumbar_vertebra_5, Vertebra L5]
+          - [VH_M_sacrum, Sacrum]
+          - ["VH_M_(ilium|ischium|pubis)_compact_bone_L", Hip bone.l]
+          - ["VH_M_(ilium|ischium|pubis)_compact_bone_R", Hip bone.r]
+      groups:
+        - id: prostate
+          frame: lower
+          nodes: [VH_M_prostate_gland, VH_M_male_genital_duct]
+      clearance:
+        - group: prostate
+          neighbours:
+            skeletal: [Hip bone.l, Hip bone.r, Sacrum, Coccyx]
+            digestive: [Rectum]
+            hubmap-urinary:
+              [
+                VH_M_fundus_of_urinary_bladder_dome,
+                VH_M_fundus_of_urinary_bladder_base1,
+                VH_M_trigone_of_urinary_bladder,
+              ]

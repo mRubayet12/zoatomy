@@ -1,0 +1,159 @@
+# TEST FIXTURE — NOT ANATOMY. All names are invented placeholders.
+# System roots (groups)
+- id: fx.sys.frame
+  kind: group
+  names: { preferred: { en: "Frame system" } }
+  systems: [fx-frame]
+  meshStatus: none
+  sources: [fixture-generated]
+  reviewStatus: draft
+
+- id: fx.sys.shell
+  kind: group
+  names: { preferred: { en: "Shell system" } }
+  systems: [fx-shell]
+  meshStatus: none
+  sources: [fixture-generated]
+  reviewStatus: draft
+
+- id: fx.sys.signal
+  kind: group
+  names: { preferred: { en: "Signal system" } }
+  systems: [fx-signal]
+  meshStatus: none
+  sources: [fixture-generated]
+  reviewStatus: draft
+
+# by-part grouping roots
+- id: fx.part.body
+  kind: group
+  names: { preferred: { en: "Body part" } }
+  systems: [fx-frame, fx-shell, fx-signal]
+  meshStatus: none
+  sources: [fixture-generated]
+  reviewStatus: draft
+
+- id: fx.part.legs
+  kind: group
+  names: { preferred: { en: "Leg part" } }
+  systems: [fx-frame]
+  meshStatus: none
+  sources: [fixture-generated]
+  reviewStatus: draft
+
+# Frame system
+- id: fx.frame.core
+  kind: structure
+  names:
+    preferred: { en: "Core block" }
+    latin: "Truncus fixturae"
+    synonyms: [{ en: "Central box" }]
+  systems: [fx-frame]
+  laterality: midline
+  depthLayer: inner
+  material: fx-solid
+  meshStatus: present
+  parents:
+    - { grouping: by-system, parent: fx.sys.frame, order: 1 }
+    - { grouping: by-part, parent: fx.part.body, order: 1 }
+  sources: [fixture-generated]
+  reviewStatus: draft
+
+- id: fx.frame.leg
+  kind: group
+  names: { preferred: { en: "Leg post" }, latin: "Columna fixturae" }
+  systems: [fx-frame]
+  laterality: bilateral
+  meshStatus: none
+  parents:
+    - { grouping: by-system, parent: fx.sys.frame, order: 2 }
+    - { grouping: by-part, parent: fx.part.legs }
+  sources: [fixture-generated]
+  reviewStatus: draft
+
+- id: fx.frame.leg.l
+  kind: structure
+  names: { preferred: { en: "Leg post (left)" }, latin: "Columna fixturae sinistra" }
+  systems: [fx-frame]
+  laterality: left
+  pairedWith: fx.frame.leg.r
+  depthLayer: inner
+  material: fx-solid
+  meshStatus: present
+  parents:
+    - { grouping: by-system, parent: fx.frame.leg, order: 1 }
+  sources: [fixture-generated]
+  reviewStatus: draft
+
+- id: fx.frame.leg.r
+  kind: structure
+  names: { preferred: { en: "Leg post (right)" }, latin: "Columna fixturae dextra" }
+  systems: [fx-frame]
+  laterality: right
+  pairedWith: fx.frame.leg.l
+  depthLayer: inner
+  material: fx-solid
+  meshStatus: present
+  parents:
+    - { grouping: by-system, parent: fx.frame.leg, order: 2 }
+  sources: [fixture-generated]
+  reviewStatus: draft
+
+# In two systems at once (tests FR-SYS-06)
+- id: fx.shared.bridge
+  kind: structure
+  names: { preferred: { en: "Bridge rod" }, synonyms: [{ en: "Connector" }] }
+  systems: [fx-frame, fx-signal]
+  laterality: midline
+  depthLayer: inner
+  material: fx-solid
+  meshStatus: present
+  parents:
+    - { grouping: by-system, parent: fx.sys.frame, order: 3 }
+    - { grouping: by-system, parent: fx.sys.signal, order: 2 }
+    - { grouping: by-part, parent: fx.part.body, order: 3 }
+  sources: [fixture-generated]
+  reviewStatus: draft
+
+# Shell system
+- id: fx.shell.dome
+  kind: structure
+  names: { preferred: { en: "Dome shell" }, latin: "Tholus fixturae" }
+  systems: [fx-shell]
+  laterality: midline
+  depthLayer: outer
+  material: fx-glass
+  meshStatus: present
+  parents:
+    - { grouping: by-system, parent: fx.sys.shell }
+    - { grouping: by-part, parent: fx.part.body, order: 2 }
+  sources: [fixture-generated]
+  reviewStatus: draft
+
+# Signal system
+- id: fx.signal.node
+  kind: structure
+  names: { preferred: { en: "Signal node" }, latin: "Nodus fixturae" }
+  systems: [fx-signal]
+  laterality: midline
+  depthLayer: inner
+  material: fx-wire
+  meshStatus: present
+  contentRef: fx.signal.node
+  parents:
+    - { grouping: by-system, parent: fx.sys.signal, order: 1 }
+    - { grouping: by-part, parent: fx.part.body, order: 4 }
+  sources: [fixture-generated]
+  reviewStatus: draft
+
+- id: fx.signal.trunk
+  kind: structure
+  names: { preferred: { en: "Signal trunk" } }
+  systems: [fx-signal]
+  laterality: midline
+  material: fx-wire
+  meshStatus: planned
+  parents:
+    - { grouping: by-system, parent: fx.sys.signal, order: 3 }
+  sources: [fixture-generated]
+  reviewStatus: draft

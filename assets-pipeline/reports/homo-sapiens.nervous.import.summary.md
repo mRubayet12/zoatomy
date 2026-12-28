@@ -1,0 +1,293 @@
+# Import summary: homo-sapiens / nervous
+
+Source: Z-Anatomy commit `4a317a3`, collection "7: Nervous system & Sense organs".
+
+- Meshes imported: 319 (709,524 triangles before optimization)
+- Groups: 48 from the source hierarchy, plus 143 left/right pair groups
+- Structures with a TA2 Latin name: 506 of 510
+- part_of relations (mesh parented to mesh in the source): 154
+- Not watertight: 44 meshes
+
+## Excluded
+
+-  Posterior transverse collateral sulcus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+-  Posterior transverse collateral sulcus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Accessory nucleus of oculomotor nerve.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Accessory nucleus of oculomotor nerve.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Amygdaloid body.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Amygdaloid body.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Angular gyrus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Angular gyrus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Anterior cochlear nucleus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Anterior cochlear nucleus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Anterior commissure: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Anterior occipital sulcus*.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Anterior occipital sulcus*.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Anterior quadrangular lobule.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Anterior quadrangular lobule.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Aqueduct of midbrain: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Auditory tube.l: Contains the inner ear (CC BY-NC-SA, University of Dundee); which ear objects come from that model is not documented, so the whole group is left out.
+- Auditory tube.r: Contains the inner ear (CC BY-NC-SA, University of Dundee); which ear objects come from that model is not documented, so the whole group is left out.
+- Base of peduncle.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Base of peduncle.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Biventral lobule.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Biventral lobule.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Calcarine sulcus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Calcarine sulcus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Caudate nucleus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Caudate nucleus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Central canal': Continuation of the central canal into Z-Anatomy's (excluded) medulla; the cord's own central canal is kept.
+- Central lobule: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Central sulcus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Central sulcus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Cingulate gyrus (Posteroventral part*).l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Cingulate gyrus (Posteroventral part*).r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Cingulate gyrus and sulcus (Middle anterior part).l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Cingulate gyrus and sulcus (Middle anterior part).r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Cingulate gyrus and sulcus (Middle posterior part).l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Cingulate gyrus and sulcus (Middle posterior part).r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Cingulate gyrus and sulcus (Posterior dorsal part).l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Cingulate gyrus and sulcus (Posterior dorsal part).r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Cingulate sulcus (Marginal part*).l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Cingulate sulcus (Marginal part*).r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Circular sulcus of insula.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Circular sulcus of insula.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Cochlea.l: Contains the inner ear (CC BY-NC-SA, University of Dundee); which ear objects come from that model is not documented, so the whole group is left out.
+- Cochlea.r: Contains the inner ear (CC BY-NC-SA, University of Dundee); which ear objects come from that model is not documented, so the whole group is left out.
+- Collateral sulcus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Collateral sulcus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Corpus callosum: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Culmen: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Cuneus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Cuneus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Declive: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Flocculus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Flocculus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Folium of vermis: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Fornix.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Fornix.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Fourth ventricle: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Globus pallidus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Globus pallidus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Gracile lobule.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Gracile lobule.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Habenula: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Hippocampal commissure: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Hippocampus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Hippocampus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Hypothalamus: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Inferior colliculus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Inferior colliculus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Inferior frontal sulcus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Inferior frontal sulcus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Inferior occipital gyrus and sulcus*.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Inferior occipital gyrus and sulcus*.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Inferior salivatory nucleus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Inferior salivatory nucleus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Inferior semilunar lobule.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Inferior semilunar lobule.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Inferior temporal gyrus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Inferior temporal gyrus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Inferior temporal sulcus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Inferior temporal sulcus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Insula (Subcentral gyrus and ant. and post. sulci*).l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Insula (Subcentral gyrus and ant. and post. sulci*).r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Interpeduncular fossa.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Interpeduncular fossa.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Intraparietal sulcus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Intraparietal sulcus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Lat_Fis-ant-Horizont.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Lat_Fis-ant-Horizont.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Lat_Fis-ant-Vertical.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Lat_Fis-ant-Vertical.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Lat_Fis-post.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Lat_Fis-post.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Lateral geniculate body.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Lateral geniculate body.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Lateral occipital gyrus (Middle occipital gyrus*).l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Lateral occipital gyrus (Middle occipital gyrus*).r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Lateral occipitotemporal gyrus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Lateral occipitotemporal gyrus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Lateral ventricle.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Lateral ventricle.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Lentiform nucleus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Lentiform nucleus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Lingual gyrus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Lingual gyrus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Lingula of cerebellum: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Lunate sulcus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Lunate sulcus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Mamillary body.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Mamillary body.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Medial geniculate body.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Medial geniculate body.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Medial occipitotemporal gyrus (Parahippocampal*).l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Medial occipitotemporal gyrus (Parahippocampal*).r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Medulla oblongata.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Medulla oblongata.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Midbrain.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Midbrain.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Middle frontal gyrus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Middle frontal gyrus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Middle temporal gyrus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Middle temporal gyrus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Motor nucleus of facial nerve.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Motor nucleus of facial nerve.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Nodule of vermis: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Nucleus ambiguus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Nucleus ambiguus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Nucleus of abducens nerve.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Nucleus of abducens nerve.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Nucleus of accessory nerve.l: Reaches up into Z-Anatomy's (excluded) medulla and floats across the cord–brainstem gap without it.
+- Nucleus of accessory nerve.r: Reaches up into Z-Anatomy's (excluded) medulla and floats across the cord–brainstem gap without it.
+- Nucleus of hypoglossal nerve.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Nucleus of hypoglossal nerve.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Nucleus of oculomotor nerve.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Nucleus of oculomotor nerve.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Nucleus of solitary tract.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Nucleus of solitary tract.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Nucleus of trochlear nerve.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Nucleus of trochlear nerve.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Occipital pole.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Occipital pole.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Occipitotemporal sulcus (Lateral part*).l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Occipitotemporal sulcus (Lateral part*).r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Olfactory sulcus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Olfactory sulcus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Olive.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Olive.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Opercular part of inferior frontal gyrus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Opercular part of inferior frontal gyrus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Optic chiasm.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Optic chiasm.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Optic tract.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Optic tract.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Orbital gyri (Frontomarginal gyrus and sulcus*).l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Orbital gyri (Frontomarginal gyrus and sulcus*).r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Orbital gyri.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Orbital gyri.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Orbital part of  inferior frontal gyrus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Orbital part of  inferior frontal gyrus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Orbital sulci (H-shaped orbital sulci*).l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Orbital sulci (H-shaped orbital sulci*).r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Orbital sulci (Lateral Orbital sulcus*).l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Orbital sulci (Lateral Orbital sulcus*).r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Paracentral gyrus and sulcus*.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Paracentral gyrus and sulcus*.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Paracentral sulcus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Paracentral sulcus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Parieto-occipital sulcus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Parieto-occipital sulcus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Peduncle of flocculus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Peduncle of flocculus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Pons.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Pons.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Postcentral gyrus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Postcentral gyrus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Postcentral sulcus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Postcentral sulcus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Posterior cochlear nucleus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Posterior cochlear nucleus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Posterior commissure: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Posterior nucleus of vagus nerve.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Posterior nucleus of vagus nerve.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Posterior quadrangular lobule.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Posterior quadrangular lobule.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Precentral gyrus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Precentral gyrus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Precentral sulcus (Superior part)*.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Precentral sulcus (Superior part)*.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Precentral sulcus (inferior part)*.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Precentral sulcus (inferior part)*.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Precuneus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Precuneus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Putamen.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Putamen.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Pyramid of medulla oblongata.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Pyramid of medulla oblongata.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Pyramis of vermis: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Red nucleus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Red nucleus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Sensory root of trigeminal nerve.l: A vertical midline ribbon inside Z-Anatomy's (excluded) brainstem (the trigeminal tract); floats without it.
+- Sensory root of trigeminal nerve.r: A vertical midline ribbon inside Z-Anatomy's (excluded) brainstem (the trigeminal tract); floats without it.
+- Septal nuclei: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Septum pellucidum: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Straight gyrus (Gyrus rectus).l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Straight gyrus (Gyrus rectus).r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Stria medullaris thalami.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Stria medullaris thalami.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Stria terminalis.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Stria terminalis.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Subparietal sulcus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Subparietal sulcus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Sulcus interm_prim-Jensen.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Sulcus interm_prim-Jensen.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Superior cerebellar peduncle.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Superior cerebellar peduncle.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Superior colliculus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Superior colliculus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Superior frontal gyrus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Superior frontal gyrus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Superior frontal sulcus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Superior frontal sulcus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Superior occipital gyri.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Superior occipital gyri.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Superior parietal lobule.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Superior parietal lobule.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Superior salivatory nucleus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Superior salivatory nucleus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Superior semilunar lobule.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Superior semilunar lobule.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Superior temporal gyrus (Lateral part).l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Superior temporal gyrus (Lateral part).r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Superior temporal sulcus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Superior temporal sulcus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Supramarginal gyrus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Supramarginal gyrus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Temporal plane.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Temporal plane.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Temporal pole.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Temporal pole.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Thalamus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Thalamus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Third ventricle: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Tonsil of cerebellum.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Tonsil of cerebellum.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Transverse frontopolar gyrus and sulcus*.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Transverse frontopolar gyrus and sulcus*.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Transverse occipital sulcus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Transverse occipital sulcus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Transverse temporal gyri.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Transverse temporal gyri.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Triangular part of inferior frontal gyrus.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Triangular part of inferior frontal gyrus.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Tuber of vermis: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Tympanic membrane.l: Contains the inner ear (CC BY-NC-SA, University of Dundee); which ear objects come from that model is not documented, so the whole group is left out.
+- Tympanic membrane.r: Contains the inner ear (CC BY-NC-SA, University of Dundee); which ear objects come from that model is not documented, so the whole group is left out.
+- Uvula of vermis: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Vestibular nuclei.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Vestibular nuclei.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Vestibule.l: Contains the inner ear (CC BY-NC-SA, University of Dundee); which ear objects come from that model is not documented, so the whole group is left out.
+- Vestibule.r: Contains the inner ear (CC BY-NC-SA, University of Dundee); which ear objects come from that model is not documented, so the whole group is left out.
+- White matter of telencephalon.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- White matter of telencephalon.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Wing of central lobule.l: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+- Wing of central lobule.r: Brain models credited by Z-Anatomy to outside sources (Brainder, white-matter model) without a verified licence; to be replaced by the HuBMAP/Allen brain (CC BY 4.0).
+
+## Skipped by the exporter (no surface to export)
+
+- Labels: 133 texts, 120 anchors
+- Ciliary body-curve.l (CURVE): hidden
+- Ciliary body-curve.r (CURVE): curve without thickness
+- Equator of eyeball.r (MESH): no faces
+- External axis of eyeball (MESH): no faces
+- Internal axis of eyeball.r (MESH): no faces
+- Meridians of eyeball.r (MESH): no faces
+- Nervous system & Sense organs.g (MESH): hidden
+
+## Names without a TA2 match (no Latin name shown)
+
+- Intermediomedial nucleus
+- Nervous system & Sense organs
+- Peripheral nervous system
+- Sense organs

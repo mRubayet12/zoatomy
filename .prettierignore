@@ -1,0 +1,10 @@
+pnpm-lock.yaml
+CLAUDE.md
+apps/web/public/generated/
+assets-pipeline/out/
+assets-pipeline/reports/
+dist/
+coverage/
+test-results/
+playwright-report/
+docs/licence-check.md

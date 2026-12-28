@@ -1,0 +1,33 @@
+# Placement checks (owner review, 2026-12-24; ADR 0030): structures that should touch their
+# neighbours without going into them. `pnpm assets:check:placement` measures, per structure, how
+# deep it goes into each closed neighbour (ray parity, then distance to its surface) and how far it
+# floats from the nearest one, on the raw exports in .cache/raw. Anything over `threshold` is
+# listed in reports/homo-sapiens.placement.summary.md. Names are source names; patterns are regexes.
+species: homo-sapiens
+threshold: 0.003
+checks:
+  - name: Cartilages
+    subjects: { export: skeletal, pattern: "artilag" }
+    neighbours: [{ export: skeletal, pattern: "." }]
+  - name: Bursae and tendon sheaths
+    subjects: { export: muscular, pattern: "[Bb]ursa|[Ss]heath" }
+    neighbours: [{ export: muscular, pattern: "." }, { export: skeletal, pattern: "." }]
+  - name: Kidneys
+    subjects: { export: hubmap-urinary, pattern: "kidney_capsule_[LR]$" }
+    neighbours:
+      - { export: skeletal, pattern: "." }
+      - { export: muscular, pattern: "Psoas|Quadratus lumborum|Diaphragm|Transversus abdominis" }
+      - { export: digestive, pattern: "Liver|colon|Duodenum|Pancreas|Stomach|Jejunum|Ileum" }
+      - { export: lymphatic, pattern: "Spleen" }
+      - { export: endocrine, pattern: "Suprarenal" }
+  - name: Urinary bladder
+    combine: Urinary bladder
+    subjects: { export: hubmap-urinary, pattern: "urinary_bladder|trigone" }
+    neighbours:
+      - { export: skeletal, pattern: "Hip bone|Sacrum|Coccyx" }
+      - {
+          export: muscular,
+          pattern: "Levator ani|Obturator internus|Rectus abdominis|Pubococcygeus|Iliococcygeus|Puborectalis",
+        }
+      - { export: digestive, pattern: "Rectum|Sigmoid colon|Ileum|Jejunum|Caecum" }
+      - { export: hubmap-prostate, pattern: "prostate|seminal_vesicle|ejaculatory" }

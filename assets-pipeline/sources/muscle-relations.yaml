@@ -1,0 +1,129 @@
+# Muscle relations from Z-Anatomy (owner reviews 10 and 11). Every other relation in
+# content/species/homo-sapiens/relations/muscle-relations.yaml is Z-Anatomy's as is. Keys:
+# structure ID without the side suffix. Flagged by Claude against the usual description in anatomy
+# texts, not corrected.
+#
+# neutral: the source's origin and insertion run opposite to the usual description. The bones are
+#   shown under one heading, "Attachments", without saying which is origin or insertion (owner
+#   review 11); an attachment that is itself doubtful stays hidden (hide). source: what the source
+#   says.
+# holdBack: innervation that differs from the usual description: hidden (owner review 11).
+neutral:
+  - muscle: hs.muscle.serratus-anterior
+    source: "Source: origin on the scapula, insertion on ribs 1-8; usually described
+      the other way round."
+  - muscle: hs.muscle.pectoralis-minor
+    source: "Source: origin on the scapula, insertion on ribs 3-5; usually described
+      the other way round."
+  - muscle: hs.muscle.subclavius
+    source: "Source: origin on the clavicle; usually its insertion (origin on the
+      first rib)."
+  - muscle: hs.muscle.scalenus-anterior
+    source: "Source: origin on the first rib, insertion on cervical vertebrae;
+      usually the other way round."
+  - muscle: hs.muscle.scalenus-medius
+    source: "Source: origin on the first rib, insertion on cervical vertebrae;
+      usually the other way round."
+  - muscle: hs.muscle.scalenus-posterior
+    source: "Source: insertion on a cervical vertebra; usually its origin."
+  - muscle: hs.muscle.rectus-anterior-capitis
+    source: "Source: origin on the occipital bone, insertion on the atlas; usually
+      the other way round."
+  - muscle: hs.muscle.rectus-lateralis-capitis
+    source: "Source: origin on the occipital bone; usually its insertion."
+  - muscle: hs.muscle.rectus-posterior-major-capitis
+    source: "Source: origin on the occipital bone, insertion on the axis; usually
+      the other way round."
+  - muscle: hs.muscle.rectus-posterior-minor-capitis
+    source: "Source: origin on the occipital bone, insertion on the atlas; usually
+      the other way round."
+  - muscle: hs.muscle.obliquus-superior-capitis
+    source: "Source: origin on the occipital bone; usually its insertion."
+  - muscle: hs.muscle.longus-capitis
+    source: "Source: origin on the occipital bone; usually its insertion."
+  - muscle: hs.muscle.thyrohyoid
+    source: "Source: origin on the hyoid, insertion on the thyroid cartilage;
+      usually the other way round."
+  - muscle: hs.muscle.procerus
+    hide:
+      - hs.bone.frontal
+    reason: Procerus is usually described as ending in the skin of the forehead, not
+      on the frontal bone.
+    source: "Source: origin on the frontal bone, insertion on the nasal bone;
+      usually origin on the nasal bone, insertion in the skin of the forehead."
+  - muscle: hs.muscle.sternocostal-head-of-pectoralis-major
+    source: "Source: insertion on the sternum and costal cartilages; usually its
+      origin."
+  - muscle: hs.muscle.rectus-abdominis
+    source: "Source: origin on the fifth costal cartilage; usually origin on the
+      pubis, insertion on costal cartilages 5-7."
+  - muscle: hs.muscle.transverse-head-of-adductor-hallucis
+    hide:
+      - hs.bone.third-metatarsal
+      - hs.bone.fourth-metatarsal
+      - hs.bone.fifth-metatarsal
+    reason: The transverse head is usually described as arising from the ligaments
+      of the 3rd-5th metatarsophalangeal joints rather than the metatarsal
+      bones.
+    source: "Source: origin on the sesamoid bones, insertion on metatarsals 3-5;
+      usually the other way round."
+  - muscle: hs.muscle.latissimus-dorsi
+    hide:
+      - hs.bone.scapula
+    reason: An attachment to the scapula is not the usual description (the muscle is
+      described as inserting on the humerus).
+    source: "Source: insertion on the scapula; usually inserted on the humerus."
+  - muscle: hs.muscle.ascending-part-of-trapezius
+    hide:
+      - hs.bone.clavicle
+      - hs.bone.occipital
+    reason: The ascending part is usually described as attached to the thoracic
+      spines and the spine of the scapula, not the clavicle or the occipital
+      bone.
+    source: "Source: origin on the clavicle, insertion on the occipital bone;
+      usually the descending part's attachments."
+  - muscle: hs.muscle.descending-part-of-trapezius
+    hide:
+      - hs.bone.scapula
+    reason: The descending part is usually described as attached to the occipital
+      bone, the nuchal ligament and the clavicle, not the scapula.
+    source: "Source: origin on the scapula; usually the occipital bone and the
+      nuchal ligament."
+holdBack:
+  - muscle: hs.muscle.oblique-head-of-adductor-hallucis
+    types:
+      - innervated_by
+    nerve: hs.nerve.ulnar
+    reason: "Source: also filed under the ulnar nerve (a nerve of the upper limb)
+      for this foot muscle."
+  - muscle: hs.muscle.transverse-head-of-adductor-hallucis
+    types:
+      - innervated_by
+    nerve: hs.nerve.ulnar
+    reason: "Source: also filed under the ulnar nerve (a nerve of the upper limb)
+      for this foot muscle."
+  - muscle: hs.muscle.oblique-head-of-adductor-pollicis
+    types:
+      - innervated_by
+    nerve: hs.nerve.median
+    reason: "Source: median nerve; usually the ulnar nerve."
+  - muscle: hs.muscle.transverse-head-of-adductor-pollicis
+    types:
+      - innervated_by
+    nerve: hs.nerve.median
+    reason: "Source: median nerve; usually the ulnar nerve."
+  - muscle: hs.muscle.obturator-internus
+    types:
+      - innervated_by
+    nerve: hs.nerve.obturator
+    reason: "Source: obturator nerve; usually its own nerve from the sacral plexus."
+  - muscle: hs.muscle.long-head-of-biceps-femoris
+    types:
+      - innervated_by
+    reason: "Source: both the tibial and the common fibular nerve for each head;
+      usually tibial for the long head, common fibular for the short head."
+  - muscle: hs.muscle.short-head-of-biceps-femoris
+    types:
+      - innervated_by
+    reason: "Source: both the tibial and the common fibular nerve for each head;
+      usually tibial for the long head, common fibular for the short head."

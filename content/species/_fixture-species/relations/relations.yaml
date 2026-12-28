@@ -1,0 +1,9 @@
+# TEST FIXTURE — NOT ANATOMY.
+- from: fx.frame.core
+  type: linked_to
+  to: fx.shared.bridge
+  sources: [fixture-generated]
+- from: fx.shared.bridge
+  type: feeds
+  to: fx.signal.node
+  sources: [fixture-generated]

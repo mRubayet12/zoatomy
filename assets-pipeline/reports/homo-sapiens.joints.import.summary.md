@@ -1,0 +1,415 @@
+# Import summary: homo-sapiens / joints
+
+Source: Z-Anatomy commit `4a317a3`, collection "3: Joints".
+
+- Meshes imported: 42 (56,320 triangles before optimization)
+- Groups: 13 from the source hierarchy, plus 8 left/right pair groups
+- Structures with a TA2 Latin name: 62 of 63
+- part_of relations (mesh parented to mesh in the source): 1
+- Not watertight: 1 meshes
+
+## Excluded
+
+- Acromioclavicular ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Acromioclavicular ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Annular ligament of radius.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Annular ligament of radius.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Anterior cruciate ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Anterior cruciate ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Anterior ligament of fibular head.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Anterior ligament of fibular head.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Anterior longitudinal ligament: Imported as a ligament or capsule (their own systems), or left out above.
+- Anterior meniscotibial ligament (Lateral meniscus).l: Imported as a ligament or capsule (their own systems), or left out above.
+- Anterior meniscotibial ligament (Lateral meniscus).r: Imported as a ligament or capsule (their own systems), or left out above.
+- Anterior meniscotibial ligament (Medial meniscus).l: Imported as a ligament or capsule (their own systems), or left out above.
+- Anterior meniscotibial ligament (Medial meniscus).r: Imported as a ligament or capsule (their own systems), or left out above.
+- Anterior sacro-iliac ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Anterior sacro-iliac ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Anterior sternoclavicular ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Anterior sternoclavicular ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Anterior talocalcaneal ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Anterior talocalcaneal ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Anterior talofibular ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Anterior talofibular ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Anterior tibiofibular ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Anterior tibiofibular ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Arcuate popliteal ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Arcuate popliteal ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Articular capsule of acromioclavicular joint.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Articular capsule of acromioclavicular joint.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Articular capsule of elbow joint.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Articular capsule of elbow joint.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Articular capsule of glenohumeral joint.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Articular capsule of glenohumeral joint.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Articular capsule of hip joint.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Articular capsule of hip joint.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Articular capsule of interphalangeal joint of great toe.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Articular capsule of interphalangeal joint of great toe.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Articular capsule of knee joint.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Articular capsule of knee joint.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Articular capsule of radiocarpal joint.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Articular capsule of radiocarpal joint.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Articular capsule of sternoclavicular joint.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Articular capsule of sternoclavicular joint.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Articular capsule of superior tibiofibular joint.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Articular capsule of superior tibiofibular joint.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Articular capsule of temporomandibular joint.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Articular capsule of temporomandibular joint.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Articular capsules of distal interphalangeal joints of foot.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Articular capsules of distal interphalangeal joints of foot.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Articular capsules of distal interphalangeal joints.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Articular capsules of distal interphalangeal joints.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Articular capsules of metacarpophalangeal joints.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Articular capsules of metacarpophalangeal joints.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Articular capsules of metatarsophalangeal joints.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Articular capsules of metatarsophalangeal joints.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Articular capsules of proximal interphalangeal joints of foot.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Articular capsules of proximal interphalangeal joints of foot.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Articular capsules of proximal interphalangeal joints.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Articular capsules of proximal interphalangeal joints.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Calcaneocuboid ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Calcaneocuboid ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Calcaneofibular ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Calcaneofibular ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Calcaneonavicular ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Calcaneonavicular ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Capitohamate interosseous ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Capitohamate interosseous ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Collateral interphalangeal ligaments of foot.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Collateral interphalangeal ligaments of foot.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Collateral interphalangeal ligaments of hand.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Collateral interphalangeal ligaments of hand.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Collateral metacarpophalangeal ligaments.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Collateral metacarpophalangeal ligaments.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Collateral metatarsophalangeal ligaments.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Collateral metatarsophalangeal ligaments.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Conoid ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Conoid ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Coraco-acromial ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Coraco-acromial ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Coracohumeral ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Coracohumeral ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Costoclavicular ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Costoclavicular ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Costotransverse ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Costotransverse ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Cricopharyngeal ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Cricopharyngeal ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Cuneocuboid interosseous ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Cuneocuboid interosseous ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Cuneometatarsal interosseous ligaments.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Cuneometatarsal interosseous ligaments.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Deep part of tibial collateral ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Deep part of tibial collateral ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Deep transverse metacarpal ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Deep transverse metacarpal ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Deep transverse metatarsal ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Deep transverse metatarsal ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Descending part of iliofemoral ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Descending part of iliofemoral ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Dorsal calcaneocuboid ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Dorsal calcaneocuboid ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Dorsal carpometacarpal ligaments.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Dorsal carpometacarpal ligaments.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Dorsal cuboideonavicular ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Dorsal cuboideonavicular ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Dorsal cuneocuboid ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Dorsal cuneocuboid ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Dorsal cuneonavicular ligaments.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Dorsal cuneonavicular ligaments.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Dorsal intercarpal ligaments.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Dorsal intercarpal ligaments.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Dorsal intercuneiform ligaments.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Dorsal intercuneiform ligaments.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Dorsal metacarpal ligaments.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Dorsal metacarpal ligaments.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Dorsal metatarsal ligaments.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Dorsal metatarsal ligaments.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Dorsal radio-ulnar ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Dorsal radio-ulnar ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Dorsal radiocarpal ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Dorsal radiocarpal ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Dorsal scaphotriquetral ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Dorsal scaphotriquetral ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Dorsal tarsometatarsal ligaments.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Dorsal tarsometatarsal ligaments.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Dorsal ulnocarpal ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Dorsal ulnocarpal ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- External intercostal membrane.l: Owner review 8: membranes (intercostal, interosseous, obturator, thyrohyoid, quadrangular) are not in the list of joint parts to import.
+- External intercostal membrane.r: Owner review 8: membranes (intercostal, interosseous, obturator, thyrohyoid, quadrangular) are not in the list of joint parts to import.
+- Fibular collateral ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Fibular collateral ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Frenula capsulae.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Frenula capsulae.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Iliolumbar ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Iliolumbar ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Inferior glenohumeral ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Inferior glenohumeral ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Inferior pubic ligament: Imported as a ligament or capsule (their own systems), or left out above.
+- Inferior transverse scapular ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Inferior transverse scapular ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Infrapatellar fat pad.l: Owner review 8: not in the list of joint parts to import (a fat pad).
+- Infrapatellar fat pad.r: Owner review 8: not in the list of joint parts to import (a fat pad).
+- Interclavicular ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Interclavicular ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Intercornual ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Intercornual ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Intercuneiform interosseous ligaments.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Intercuneiform interosseous ligaments.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Internal intercostal membrane.l: Owner review 8: membranes (intercostal, interosseous, obturator, thyrohyoid, quadrangular) are not in the list of joint parts to import.
+- Internal intercostal membrane.r: Owner review 8: membranes (intercostal, interosseous, obturator, thyrohyoid, quadrangular) are not in the list of joint parts to import.
+- Interosseous membrane of forearm.l: Owner review 8: membranes (intercostal, interosseous, obturator, thyrohyoid, quadrangular) are not in the list of joint parts to import.
+- Interosseous membrane of forearm.r: Owner review 8: membranes (intercostal, interosseous, obturator, thyrohyoid, quadrangular) are not in the list of joint parts to import.
+- Interosseous membrane of leg.l: Owner review 8: membranes (intercostal, interosseous, obturator, thyrohyoid, quadrangular) are not in the list of joint parts to import.
+- Interosseous membrane of leg.r: Owner review 8: membranes (intercostal, interosseous, obturator, thyrohyoid, quadrangular) are not in the list of joint parts to import.
+- Interosseous metacarpal ligaments.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Interosseous metacarpal ligaments.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Interosseous sacro-iliac ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Interosseous sacro-iliac ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Intersesamoid ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Intersesamoid ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Interspinous ligaments: Imported as a ligament or capsule (their own systems), or left out above.
+- Intertransverse ligaments.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Intertransverse ligaments.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Intra-articular ligament of head of rib: Imported as a ligament or capsule (their own systems), or left out above.
+- Intra-articular ligament of head of rib.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Ischiofemoral ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Ischiofemoral ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Lateral talocalcaneal ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Lateral talocalcaneal ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Lateral temporomandibular ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Lateral temporomandibular ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Lateral thyrohyoid ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Lateral thyrohyoid ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Ligament of head of femur.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Ligament of head of femur.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Ligamenta flava: Imported as a ligament or capsule (their own systems), or left out above.
+- Long plantar ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Long plantar ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Lunotriquetral interosseous ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Lunotriquetral interosseous ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Medial talocalcaneal ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Medial talocalcaneal ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Median cricothyroid ligament: Imported as a ligament or capsule (their own systems), or left out above.
+- Median thyrohyoid ligament: Imported as a ligament or capsule (their own systems), or left out above.
+- Meniscopatellar ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Meniscopatellar ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Metatarsal interosseous ligaments.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Metatarsal interosseous ligaments.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Middle glenohumeral ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Middle glenohumeral ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Nuchal ligament: Imported as a ligament or capsule (their own systems), or left out above.
+- Nucleus pulposus C2-C3: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus C3-C4: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus C4-C5: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus C5-C6: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus C6-C7: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus C7-T1: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus L1-L2: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus L2-L3: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus L3-L4: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus L4-L5: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus L5-S1: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus T1-T2: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus T10-T11: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus T11-T12: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus T12-L1: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus T2-T3: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus T3-T4: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus T4-T5: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus T5-T6: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus T6-T7: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus T7-T8: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus T8-T9: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Nucleus pulposus T9-T10: Owner review 7/8: left out. The source's nuclei are plain spheres (3–14 mm), a schematic stand-in.
+- Oblique cord.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Oblique cord.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Oblique popliteal ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Oblique popliteal ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Obturator membrane.l: Owner review 8: membranes (intercostal, interosseous, obturator, thyrohyoid, quadrangular) are not in the list of joint parts to import.
+- Obturator membrane.r: Owner review 8: membranes (intercostal, interosseous, obturator, thyrohyoid, quadrangular) are not in the list of joint parts to import.
+- Palmar capitohamate ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Palmar capitohamate ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Palmar carpometacarpal ligaments.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Palmar carpometacarpal ligaments.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Palmar interphalangeal ligaments.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Palmar interphalangeal ligaments.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Palmar lunotriquetral ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Palmar lunotriquetral ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Palmar metacarpal ligaments.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Palmar metacarpal ligaments.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Palmar radio-ulnar ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Palmar radio-ulnar ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Palmar scaphotriquetral ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Palmar scaphotriquetral ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Palmar trapezoideocapitate ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Palmar trapezoideocapitate ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Pisohamate ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Pisohamate ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Pisometacarpal ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Pisometacarpal ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Pisotriquetral ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Pisotriquetral ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Plantar calcaneocuboid ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Plantar calcaneocuboid ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Plantar calcaneonavicular ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Plantar calcaneonavicular ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Plantar cuboideonavicular ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Plantar cuboideonavicular ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Plantar cuneocuboid ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Plantar cuneocuboid ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Plantar cuneonavicular ligaments.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Plantar cuneonavicular ligaments.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Plantar intercuneiform ligaments.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Plantar intercuneiform ligaments.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Plantar interphalangeal ligaments.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Plantar interphalangeal ligaments.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Plantar metatarsal ligaments.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Plantar metatarsal ligaments.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Plantar metatarsophalangeal ligaments.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Plantar metatarsophalangeal ligaments.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Plantar tarsometatarsal ligaments.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Plantar tarsometatarsal ligaments.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Popliteofibular ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Popliteofibular ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Posterior cruciate ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Posterior cruciate ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Posterior ligament of fibular head.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Posterior ligament of fibular head.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Posterior longitudinal ligament: Imported as a ligament or capsule (their own systems), or left out above.
+- Posterior meniscotibial ligament (Lateral meniscus).l: Imported as a ligament or capsule (their own systems), or left out above.
+- Posterior meniscotibial ligament (Lateral meniscus).r: Imported as a ligament or capsule (their own systems), or left out above.
+- Posterior meniscotibial ligament (Medial meniscus).l: Imported as a ligament or capsule (their own systems), or left out above.
+- Posterior meniscotibial ligament (Medial meniscus).r: Imported as a ligament or capsule (their own systems), or left out above.
+- Posterior sacro-iliac ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Posterior sacro-iliac ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Posterior sternoclavicular ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Posterior sternoclavicular ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Posterior talocalcaneal ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Posterior talocalcaneal ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Posterior talofibular ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Posterior talofibular ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Posterior tibiofibular ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Posterior tibiofibular ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Posterior tibiotalar ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Posterior tibiotalar ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Pterygospinous ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Pterygospinous ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Pubofemoral ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Pubofemoral ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Quadrangular membrane.l: Owner review 8: membranes (intercostal, interosseous, obturator, thyrohyoid, quadrangular) are not in the list of joint parts to import.
+- Quadrangular membrane.r: Owner review 8: membranes (intercostal, interosseous, obturator, thyrohyoid, quadrangular) are not in the list of joint parts to import.
+- Quadrate ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Quadrate ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Radial collateral ligament of wrist joint.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Radial collateral ligament of wrist joint.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Radial collateral ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Radial collateral ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Radiate carpal ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Radiate carpal ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Radiate ligament of head of rib.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Radiate ligament of head of rib.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Radiocapitate ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Radiocapitate ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Radioscaphocapitate ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Radioscaphocapitate ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Sacrospinous ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Sacrospinous ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Sacrotuberous ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Sacrotuberous ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Scaphocapitate ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Scaphocapitate ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Scapholunate interosseous ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Scapholunate interosseous ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Scaphotrapeziotrapezoidal ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Scaphotrapeziotrapezoidal ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Sphenomandibular ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Sphenomandibular ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Stylohyoid ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Stylohyoid ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Stylomandibular ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Stylomandibular ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Superficial part of tibial collateral ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Superficial part of tibial collateral ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Superior glenohumeral ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Superior glenohumeral ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Superior pubic ligament: Imported as a ligament or capsule (their own systems), or left out above.
+- Superior transverse scapular ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Superior transverse scapular ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Supraspinous ligament: Imported as a ligament or capsule (their own systems), or left out above.
+- Talocalcaneal interosseous ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Talocalcaneal interosseous ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Talonavicular ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Talonavicular ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Tibiocalcaneal ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Tibiocalcaneal ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Tibionavicular ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Tibionavicular ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Transverse acetabular ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Transverse acetabular ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Transverse humeral ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Transverse humeral ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Transverse ligament of knee.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Transverse ligament of knee.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Transverse part of iliofemoral ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Transverse part of iliofemoral ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Transverse tibiofibular ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Transverse tibiofibular ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Trapeziotrapezoidal interosseous ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Trapeziotrapezoidal interosseous ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Trapezoid ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Trapezoid ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Trapezoideocapitate interosseous ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Trapezoideocapitate interosseous ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Triquetrocapitate ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Triquetrocapitate ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Triquetrohamate ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Triquetrohamate ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Triradiate cartilage.l: A growth cartilage of the hip bone, absent in an adult body.
+- Triradiate cartilage.r: A growth cartilage of the hip bone, absent in an adult body.
+- Ulnar collateral ligament of wrist joint.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Ulnar collateral ligament of wrist joint.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Ulnar collateral ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Ulnar collateral ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Ulnocapitate ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Ulnocapitate ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Ulnolunate ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Ulnolunate ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Ulnopisiform ligament: Imported as a ligament or capsule (their own systems), or left out above.
+- Ulnopisiform ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Ulnotriquetral ligament.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Ulnotriquetral ligament.r: Imported as a ligament or capsule (their own systems), or left out above.
+- Zona orbicularis.l: Imported as a ligament or capsule (their own systems), or left out above.
+- Zona orbicularis.r: Imported as a ligament or capsule (their own systems), or left out above.
+
+## Skipped by the exporter (no surface to export)
+
+- Labels: 113 texts, 66 anchors
+- nothing else
+
+## Names without a TA2 match (no Latin name shown)
+
+- Intervertebral disc C2-C3
+- Intervertebral disc C3-C4
+- Intervertebral disc C4-C5
+- Intervertebral disc C5-C6
+- Intervertebral disc C6-C7
+- Intervertebral disc C7-T1
+- Intervertebral disc L1-L2
+- Intervertebral disc L2-L3
+- Intervertebral disc L3-L4
+- Intervertebral disc L4-L5
+- Intervertebral disc L5-S1
+- Intervertebral disc T1-T2
+- Intervertebral disc T10-T11
+- Intervertebral disc T11-T12
+- Intervertebral disc T12-L1
+- Intervertebral disc T2-T3
+- Intervertebral disc T3-T4
+- Intervertebral disc T4-T5
+- Intervertebral disc T5-T6
+- Intervertebral disc T6-T7
+- Intervertebral disc T7-T8
+- Intervertebral disc T8-T9
+- Intervertebral disc T9-T10
+- Sacrococcygeal symphysis

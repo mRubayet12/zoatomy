@@ -1,0 +1,445 @@
+- id: z-anatomy
+  kind: dataset
+  title: "Z-Anatomy – The libre 3D atlas of anatomy (Blender template, commit 4a317a3, 2026-12-16)"
+  url: https://github.com/Z-Anatomy/Models-of-human-anatomy
+  license: CC-BY-SA-4.0
+  note: "Structure names and hierarchy. Derived from BodyParts3D © DBCLS (CC BY 4.0)."
+
+- id: ta2-z-anatomy
+  kind: terminology
+  title: "Terminologia Anatomica, 2nd ed. (TA2, FIPAT), as distributed in Z-Anatomy's TA2.csv"
+  url: https://libraries.dal.ca/Fipat/ta2.html
+  # FIPAT's terms (TA2 front matter, read 2026-12-25): the individual terms are in the public
+  # domain; the publication is CC BY-ND 4.0. Zoatomy uses individual Latin terms only: no TA2
+  # codes and no TA2 ordering (the owner's decision, 2026-12-26; not legal advice).
+  license: "Terms: public domain; publication: CC BY-ND 4.0"
+  citation: "FIPAT. Terminologia Anatomica. 2nd ed. FIPAT.library.dal.ca. Federative International Programme for Anatomical Terminology, 2019."
+  note: "Latin names, matched to Z-Anatomy English names by exact text, or through Z-Anatomy's expansion rows to their official TA2 parent entry; rows after 7112 (Z-Anatomy's own) are not used. Individual terms only: TA2 codes and TA2 ordering are not used."
+
+- id: hubmap-hra-v2
+  kind: dataset
+  title: "HuBMAP Human Reference Atlas v2.0, 3D Reference Object Library: male 'united' model (2023-12-15): Allen Human Reference Atlas brain and the urinary system"
+  url: https://github.com/hubmapconsortium/ccf-releases/tree/main/v2.0
+  license: CC-BY-4.0
+  note: "Brain and urinary-system part names (the source's node names), UBERON IDs and crosswalk labels (ASCT+B to 3D crosswalk v1.5). Brain mirrored left-right and registered into the Z-Anatomy skull; urinary system placed into the Z-Anatomy body."
+
+- id: eb1911-alimentary-canal
+  kind: publication
+  title: 'Encyclopædia Britannica, 11th ed. (1911), vol. 1: "Alimentary Canal" (Wikisource transcription)'
+  url: https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Alimentary_Canal
+  license: "Public domain"
+  note: "Used for the model's caveats: the jejunum is the upper two-fifths and the ileum the remaining three-fifths of the small intestine beyond the duodenum, with no absolute point between them; the caecum is a blind sac below the ileo-caecal junction; the hepatic and splenic flexures; the rectum begins in front of the third piece of the sacrum. Quotes checked on 2026-12-23."
+
+- id: bodyparts3d-4-0
+  kind: dataset
+  title: "BodyParts3D 4.0, part-of tree (DBCLS, 2026-11-19 archive): BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+  url: https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html
+  license: CC-BY-4.0
+  note: "Used as evidence only, no geometry: its 'rectum' (FMA14544, element FJ2571) is the same shape as Z-Anatomy's 'Sigmoid colon' mesh (typical surface distance 3 mm), so that mesh is named the rectum. Checked 2026-12-23. Also the source of the synonym 'Seminal vesicle' for TA2's seminal gland (its parts list names it so; 2026-12-24)."
+
+- id: eb1911-brain
+  kind: publication
+  title: 'Encyclopædia Britannica, 11th ed. (1911), vol. 4: "Brain" (Wikisource transcription)'
+  url: https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Brain
+  license: "Public domain"
+  note: "Used for the medulla and spinal cord notes: 'The grey matter of the medulla oblongata ... is in part continuous with the grey matter of the spinal cord'; 'In the lower part of the medulla a central canal continuous with that of the cord exists'. Quotes checked on 2026-12-24."
+
+- id: eb1911-spinal-cord
+  kind: publication
+  title: 'Encyclopædia Britannica, 11th ed. (1911), vol. 25: "Spinal Cord" (Wikisource transcription)'
+  url: https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Spinal_Cord
+  license: "Public domain"
+  note: "Used for the medulla and spinal cord notes: the spinal cord 'reaches from the foramen magnum to the lower margin of the first lumbar vertebra'. Quote checked on 2026-12-24."
+
+- id: zoatomy-tree
+  kind: generated
+  title: "Zoatomy's own navigation tree: system, body region, structure"
+  note: "The groups for each system's body regions (head, neck, thorax, abdomen, pelvis, upper and lower limb and their parts, several regions). Regions come from the asset pipeline; the names are plain English region names."
+
+# Wikipedia articles the descriptions are adapted from (owner review 10; CLAUDE.md §7.7):
+# shortened and reworded, no fact added; each linked to the revision used.
+
+- id: wp-abdominal-aorta
+  kind: website
+  title: 'Wikipedia: "Abdominal aorta" (revision 1393425275, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Abdominal_aorta&oldid=1393425275
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-adrenal-gland
+  kind: website
+  title: 'Wikipedia: "Adrenal gland" (revision 1393423558, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Adrenal_gland&oldid=1393423558
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-biceps
+  kind: website
+  title: 'Wikipedia: "Biceps" (revision 1393426354, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Biceps&oldid=1393426354
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-bladder
+  kind: website
+  title: 'Wikipedia: "Bladder" (revision 1393423788, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Bladder&oldid=1393423788
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-clavicle
+  kind: website
+  title: 'Wikipedia: "Clavicle" (revision 1393423648, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Clavicle&oldid=1393423648
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-deltoid-muscle
+  kind: website
+  title: 'Wikipedia: "Deltoid muscle" (revision 1393427205, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Deltoid_muscle&oldid=1393427205
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-epididymis
+  kind: website
+  title: 'Wikipedia: "Epididymis" (revision 1393425070, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Epididymis&oldid=1393425070
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-esophagus
+  kind: website
+  title: 'Wikipedia: "Esophagus" (revision 1393424348, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Esophagus&oldid=1393424348
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-femoral-artery
+  kind: website
+  title: 'Wikipedia: "Femoral artery" (revision 1393425106, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Femoral_artery&oldid=1393425106
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-femoral-nerve
+  kind: website
+  title: 'Wikipedia: "Femoral nerve" (revision 1393426206, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Femoral_nerve&oldid=1393426206
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-femur
+  kind: website
+  title: 'Wikipedia: "Femur" (revision 1393423655, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Femur&oldid=1393423655
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-gallbladder
+  kind: website
+  title: 'Wikipedia: "Gallbladder" (revision 1393424481, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Gallbladder&oldid=1393424481
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-gluteus-maximus
+  kind: website
+  title: 'Wikipedia: "Gluteus maximus" (revision 1393427326, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Gluteus_maximus&oldid=1393427326
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-heart
+  kind: website
+  title: 'Wikipedia: "Heart" (revision 1393423835, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Heart&oldid=1393423835
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-hip-bone
+  kind: website
+  title: 'Wikipedia: "Hip bone" (revision 1393428005, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Hip_bone&oldid=1393428005
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-human-brain
+  kind: website
+  title: 'Wikipedia: "Human brain" (revision 1393425361, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Human_brain&oldid=1393425361
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-human-eye
+  kind: website
+  title: 'Wikipedia: "Human eye" (revision 1393428334, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Human_eye&oldid=1393428334
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-human-skin
+  kind: website
+  title: 'Wikipedia: "Human skin" (revision 1393434692, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Human_skin&oldid=1393434692
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-humerus
+  kind: website
+  title: 'Wikipedia: "Humerus" (revision 1393423724, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Humerus&oldid=1393423724
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-kidney
+  kind: website
+  title: 'Wikipedia: "Kidney" (revision 1393423688, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Kidney&oldid=1393423688
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-large-intestine
+  kind: website
+  title: 'Wikipedia: "Large intestine" (revision 1393424040, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Large_intestine&oldid=1393424040
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section and body: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-lens-vertebrate-anatomy
+  kind: website
+  title: 'Wikipedia: "Lens (vertebrate anatomy)" (revision 1393424818, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Lens_%28vertebrate_anatomy%29&oldid=1393424818
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-liver
+  kind: website
+  title: 'Wikipedia: "Liver" (revision 1393435275, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Liver&oldid=1393435275
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-lung
+  kind: website
+  title: 'Wikipedia: "Lung" (revision 1393423845, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Lung&oldid=1393423845
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-mandible
+  kind: website
+  title: 'Wikipedia: "Mandible" (revision 1393428066, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Mandible&oldid=1393428066
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-optic-nerve
+  kind: website
+  title: 'Wikipedia: "Optic nerve" (revision 1393425146, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Optic_nerve&oldid=1393425146
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-palatine-tonsil
+  kind: website
+  title: 'Wikipedia: "Palatine tonsil" (revision 1393424921, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Palatine_tonsil&oldid=1393424921
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section and body: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-pancreas
+  kind: website
+  title: 'Wikipedia: "Pancreas" (revision 1393423862, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Pancreas&oldid=1393423862
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-patella
+  kind: website
+  title: 'Wikipedia: "Patella" (revision 1393423860, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Patella&oldid=1393423860
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-pituitary-gland
+  kind: website
+  title: 'Wikipedia: "Pituitary gland" (revision 1393423661, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Pituitary_gland&oldid=1393423661
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-prostate
+  kind: website
+  title: 'Wikipedia: "Prostate" (revision 1393423968, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Prostate&oldid=1393423968
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-pulmonary-artery
+  kind: website
+  title: 'Wikipedia: "Pulmonary artery" (revision 1393425183, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Pulmonary_artery&oldid=1393425183
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-sartorius-muscle
+  kind: website
+  title: 'Wikipedia: "Sartorius muscle" (revision 1393426581, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Sartorius_muscle&oldid=1393426581
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-scapula
+  kind: website
+  title: 'Wikipedia: "Scapula" (revision 1393423697, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Scapula&oldid=1393423697
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-sciatic-nerve
+  kind: website
+  title: 'Wikipedia: "Sciatic nerve" (revision 1393425283, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Sciatic_nerve&oldid=1393425283
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-small-intestine
+  kind: website
+  title: 'Wikipedia: "Small intestine" (revision 1393424210, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Small_intestine&oldid=1393424210
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-spinal-cord
+  kind: website
+  title: 'Wikipedia: "Spinal cord" (revision 1393435362, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Spinal_cord&oldid=1393435362
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section and body: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-spleen
+  kind: website
+  title: 'Wikipedia: "Spleen" (revision 1393423896, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Spleen&oldid=1393423896
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-sternocleidomastoid-muscle
+  kind: website
+  title: 'Wikipedia: "Sternocleidomastoid muscle" (revision 1393427111, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Sternocleidomastoid_muscle&oldid=1393427111
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-sternum
+  kind: website
+  title: 'Wikipedia: "Sternum" (revision 1393428029, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Sternum&oldid=1393428029
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-stomach
+  kind: website
+  title: 'Wikipedia: "Stomach" (revision 1393423881, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Stomach&oldid=1393423881
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-superior-vena-cava
+  kind: website
+  title: 'Wikipedia: "Superior vena cava" (revision 1393426438, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Superior_vena_cava&oldid=1393426438
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-temporalis-muscle
+  kind: website
+  title: 'Wikipedia: "Temporalis muscle" (revision 1393427022, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Temporalis_muscle&oldid=1393427022
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-testicle
+  kind: website
+  title: 'Wikipedia: "Testicle" (revision 1393424086, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Testicle&oldid=1393424086
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-thoracic-diaphragm
+  kind: website
+  title: 'Wikipedia: "Thoracic diaphragm" (revision 1393426968, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Thoracic_diaphragm&oldid=1393426968
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-thymus
+  kind: website
+  title: 'Wikipedia: "Thymus" (revision 1393424005, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Thymus&oldid=1393424005
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-thyroid
+  kind: website
+  title: 'Wikipedia: "Thyroid" (revision 1393423763, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Thyroid&oldid=1393423763
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-thyroid-cartilage
+  kind: website
+  title: 'Wikipedia: "Thyroid cartilage" (revision 1393430693, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Thyroid_cartilage&oldid=1393430693
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-tibia
+  kind: website
+  title: 'Wikipedia: "Tibia" (revision 1393423802, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Tibia&oldid=1393423802
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-tongue
+  kind: website
+  title: 'Wikipedia: "Tongue" (revision 1393423998, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Tongue&oldid=1393423998
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-trachea
+  kind: website
+  title: 'Wikipedia: "Trachea" (revision 1393424112, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Trachea&oldid=1393424112
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-triceps
+  kind: website
+  title: 'Wikipedia: "Triceps" (revision 1393427936, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Triceps&oldid=1393427936
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-urethra
+  kind: website
+  title: 'Wikipedia: "Urethra" (revision 1393423775, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Urethra&oldid=1393423775
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-vagus-nerve
+  kind: website
+  title: 'Wikipedia: "Vagus nerve" (revision 1393425132, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Vagus_nerve&oldid=1393425132
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section: shortened and reworded, no fact added. Changes were made."
+
+- id: wp-vas-deferens
+  kind: website
+  title: 'Wikipedia: "Vas deferens" (revision 1393425076, 2026-12-26)'
+  url: https://en.wikipedia.org/w/index.php?title=Vas_deferens&oldid=1393425076
+  license: CC-BY-SA-4.0
+  note: "Description adapted for Zoatomy from the article's lead section and body: shortened and reworded, no fact added. Changes were made."

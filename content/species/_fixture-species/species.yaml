@@ -1,0 +1,105 @@
+# TEST FIXTURE — NOT ANATOMY.
+# A tiny fictional species made of primitive shapes. It exists only so tests can prove that the
+# app has no hard-coded human anatomy (CLAUDE.md §7.8, §10.4). It deliberately uses a different
+# frame, system list and view set from humans. Excluded from production builds (fixture: true).
+id: fixture-species
+schemaVersion: 1
+fixture: true
+displayName: { en: "Fixture species (test only)" }
+scientificName: "Fixtura primitiva"
+variants:
+  - id: default
+    default: true
+# Quadruped-style frame: +X is cranial, +Y dorsal, -Z is the subject's left.
+anatomicalFrame:
+  up: [0, 1, 0]
+  forward: [1, 0, 0]
+  left: [0, 0, -1]
+  units: meters
+terminology: fixture
+systems:
+  - id: fx-frame
+    name: { en: "Frame system" }
+    colorSwatch: "#C9B98F"
+    rootNode: fx.sys.frame
+  - id: fx-shell
+    name: { en: "Shell system" }
+    colorSwatch: "#6FA3B8"
+    rootNode: fx.sys.shell
+  - id: fx-signal
+    name: { en: "Signal system" }
+    colorSwatch: "#D9C34A"
+    rootNode: fx.sys.signal
+groupings:
+  - id: by-system
+    name: { en: "By system" }
+    default: true
+  - id: by-part
+    name: { en: "By part" }
+views:
+  - id: lateral-left
+    short: "LL"
+    label: { en: "Lateral (left)" }
+    direction: [0, 0, -1]
+    up: [0, 1, 0]
+    shortcut: "1"
+  - id: lateral-right
+    short: "LR"
+    label: { en: "Lateral (right)" }
+    direction: [0, 0, 1]
+    up: [0, 1, 0]
+    shortcut: "2"
+  - id: dorsal
+    short: "Dor"
+    label: { en: "Dorsal" }
+    direction: [0, 1, 0]
+    up: [1, 0, 0]
+    shortcut: "3"
+  - id: ventral
+    short: "Ven"
+    label: { en: "Ventral" }
+    direction: [0, -1, 0]
+    up: [1, 0, 0]
+    shortcut: "4"
+  - id: cranial
+    short: "Cr"
+    label: { en: "Cranial" }
+    direction: [1, 0, 0]
+    up: [0, 1, 0]
+    shortcut: "5"
+  - id: caudal
+    short: "Ca"
+    label: { en: "Caudal" }
+    direction: [-1, 0, 0]
+    up: [0, 1, 0]
+    shortcut: "6"
+defaultView: lateral-left
+depthLayers: [outer, inner]
+relationTypes:
+  - id: linked_to
+    label: { en: "Linked to" }
+    symmetric: true
+  - id: feeds
+    label: { en: "Feeds" }
+    symmetric: false
+materialPresets:
+  - id: fx-solid
+    name: { en: "Fixture solid" }
+    color: "#D8CBA8"
+    roughness: 0.6
+    metalness: 0
+  - id: fx-glass
+    name: { en: "Fixture shell" }
+    color: "#7FB2C6"
+    roughness: 0.35
+    metalness: 0
+  - id: fx-wire
+    name: { en: "Fixture signal" }
+    color: "#E2C84B"
+    roughness: 0.5
+    metalness: 0
+assetChunks:
+  - id: fx.frame
+    systems: [fx-frame]
+  - id: fx.shell-signal
+    systems: [fx-shell, fx-signal]

@@ -1,0 +1,24 @@
+{
+  "name": "@zoatomy/content-build",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Validates content/ and compiles per-species JSON bundles and search indexes (CLAUDE.md §7.6).",
+  "type": "module",
+  "scripts": {
+    "build": "tsx src/cli.ts",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@zoatomy/anatomy-schema": "workspace:*",
+    "minisearch": "7.2.0",
+    "yaml": "2.9.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "tsx": "4.23.16",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2"
+  }
+}

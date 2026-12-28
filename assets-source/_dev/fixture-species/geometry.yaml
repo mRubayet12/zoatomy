@@ -1,0 +1,30 @@
+# DEV-ONLY geometry source for the fixture species (CLAUDE.md §6.9). Not anatomy.
+# Frame: +X cranial, +Y dorsal, -Z subject's left. Units: meters.
+speciesId: fixture-species
+sourceAssets: [zoatomy-fixture-primitives]
+chunks:
+  - id: fx.frame
+    meshes:
+      - { structureId: fx.frame.core, shape: box, size: [0.6, 0.2, 0.26], position: [0, 0.5, 0] }
+      - {
+          structureId: fx.frame.leg.l,
+          shape: box,
+          size: [0.08, 0.4, 0.08],
+          position: [0, 0.2, -0.09],
+        }
+      - {
+          structureId: fx.frame.leg.r,
+          shape: box,
+          size: [0.08, 0.4, 0.08],
+          position: [0, 0.2, 0.09],
+        }
+      - {
+          structureId: fx.shared.bridge,
+          shape: box,
+          size: [0.12, 0.05, 0.05],
+          position: [0.35, 0.5, 0],
+        }
+  - id: fx.shell-signal
+    meshes:
+      - { structureId: fx.shell.dome, shape: sphere, radius: 0.16, position: [-0.05, 0.66, 0] }
+      - { structureId: fx.signal.node, shape: sphere, radius: 0.06, position: [0.45, 0.5, 0] }
